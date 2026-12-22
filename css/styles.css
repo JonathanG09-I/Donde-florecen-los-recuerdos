@@ -1,0 +1,120 @@
+
+/* =========================================
+   DONDE FLORECEN LOS RECUERDOS
+   ESTILOS GENERALES
+========================================= */
+
+/* 1. VARIABLES DE DISEÑO */
+
+:root {
+    --crema: #F7F0E2;
+    --crema-oscuro: #EDE1CA;
+
+    --amarillo: #E6B94A;
+    --oro: #C89A36;
+    --oro-claro: #F1D58B;
+
+    --verde: #77835D;
+    --verde-oscuro: #526044;
+
+    --terracota: #D98A69;
+    --rosado: #E9B6A5;
+
+    --tinta: #463A2D;
+    --tinta-suave: #756656;
+
+    --blanco: #FFFDF8;
+
+    --fuente-titulos: 'Cormorant Garamond', serif;
+    --fuente-texto: 'Lora', serif;
+    --fuente-manuscrita: 'Caveat', cursive;
+
+    --sombra-suave:
+        0 10px 35px rgba(70, 58, 45, 0.10);
+
+    --transicion:
+        0.4s ease;
+}
+
+
+/* 2. REINICIO GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--fuente-texto);
+    color: var(--tinta);
+    background: var(--crema);
+    overflow-x: hidden;
+}
+
+button {
+    font: inherit;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--oro);
+    outline-offset: 5px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* 3. CONTENEDOR PRINCIPAL */
+
+#app {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+}
+
+
+/* 4. TEXTURAS Y DETALLES */
+
+.textura-papel {
+    background-image:
+        radial-gradient(
+            rgba(200, 154, 54, 0.07) 0.7px,
+            transparent 0.7px
+        );
+
+    background-size: 9px 9px;
+}
+
+
+/* 5. ELEMENTOS DECORATIVOS */
+
+.decoracion-dorada {
+    color: var(--oro);
+}
+
+.texto-manuscrito {
+    font-family: var(--fuente-manuscrita);
+}
+
+
+/* 6. ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

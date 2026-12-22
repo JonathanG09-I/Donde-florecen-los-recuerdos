@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#F7F0E2">
+    <meta name="description" content="Un pequeño jardín creado para ti, Rakel. Una historia de momentos, palabras y pequeños detalles.">
+
+    <title>Donde florecen los recuerdos | Para Rakel</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/portada.css">
+    <link rel="stylesheet" href="css/jardin.css">
+    <link rel="stylesheet" href="css/capitulos.css">
+    <link rel="stylesheet" href="css/galeria.css">
+    <link rel="stylesheet" href="css/botiquin.css">
+    <link rel="stylesheet" href="css/reproductor.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         PORTADA PRINCIPAL
+    ====================================== -->
+
+    <main id="app">
+
+        <section id="portada" class="portada">
+
+            <div class="portada__decoracion" aria-hidden="true">
+                <span class="flor flor--uno">✿</span>
+                <span class="flor flor--dos">✿</span>
+                <span class="flor flor--tres">✿</span>
+            </div>
+
+            <div class="portada__contenido">
+
+                <p class="portada__etiqueta">
+                    UN PEQUEÑO LUGAR HECHO PARA TI
+                </p>
+
+                <h1 class="portada__titulo">
+                    Donde florecen
+                    <span>los recuerdos</span>
+                </h1>
+
+                <p class="portada__subtitulo">
+                    Un pequeño jardín creado para ti
+                </p>
+
+                <p class="portada__descripcion">
+                    Una historia de momentos, palabras y pequeños detalles.
+                </p>
+
+                <button
+                    id="abrir-sobre"
+                    class="boton-portada"
+                    type="button"
+                >
+                    Descubrir este pequeño lugar
+                </button>
+
+            </div>
+
+            <div class="portada__sobre" id="sobre">
+
+                <div class="sobre__contenido">
+
+                    <p class="sobre__destinataria">
+                        Para Rakel
+                    </p>
+
+                    <button
+                        id="abrir-carta"
+                        class="sobre__sello"
+                        type="button"
+                        aria-label="Abrir la carta"
+                    >
+                        <span aria-hidden="true">✿</span>
+                    </button>
+
+                    <p class="sobre__indicacion">
+                        Una pequeña carta te espera
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CARTA DE BIENVENIDA
+        ====================================== -->
+
+        <section
+            id="bienvenida"
+            class="bienvenida"
+            hidden
+            aria-labelledby="bienvenida-titulo"
+        >
+
+            <article class="carta">
+
+                <div class="carta__adorno" aria-hidden="true">
+                    ✿
+                </div>
+
+                <p class="carta__destinataria">
+                    Para ti, Rakel:
+                </p>
+
+                <h2 id="bienvenida-titulo" class="carta__titulo">
+                    Bienvenida a este pequeño jardín
+                </h2>
+
+                <div class="carta__texto">
+
+                    <p>
+                        Hay lugares que se construyen con ladrillos,
+                        otros con recuerdos, y algunos simplemente
+                        con palabras.
+                    </p>
+
+                    <p>
+                        Este pequeño jardín fue creado pensando en ti.
+                        Entre sus flores encontrarás recuerdos, cartas,
+                        canciones, fotografías y pequeños detalles que
+                        guardan un significado especial.
+                    </p>
+
+                    <p>
+                        Cada rincón tiene algo que contarte. Algunos te
+                        harán recordar momentos que compartimos, otros
+                        te sacarán una sonrisa y quizás encuentres alguna
+                        sorpresa que no esperabas.
+                    </p>
+
+                    <p>
+                        No tienes que recorrerlo todo de una vez.
+                        Puedes explorar a tu ritmo, detenerte donde
+                        quieras y volver cuando te apetezca.
+                    </p>
+
+                    <p>
+                        Espero que disfrutes cada pequeño detalle,
+                        porque detrás de cada uno hay tiempo, cariño
+                        y una parte de todo lo bonito que significas
+                        para mí.
+                    </p>
+
+                    <p>
+                        Bienvenida a este pequeño jardín.
+                    </p>
+
+                </div>
+
+                <p class="carta__firma">
+                    Con mucho cariño. 🌻
+                </p>
+
+                <button
+                    id="entrar-jardin"
+                    class="boton-portada"
+                    type="button"
+                >
+                    Entrar al jardín
+                </button>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             JARDÍN PRINCIPAL
+        ====================================== -->
+
+        
+        <section id="jardin" class="jardin" hidden>
+
+            <header class="jardin__encabezado">
+                <span class="jardin__etiqueta">UN LUGAR HECHO CON CARIÑO</span>
+                <h1>Un jardín para Rakel</h1>
+                <p>No hay un orden para descubrir los recuerdos.</p>
+            </header>
+
+            <div class="jardin__paisaje">
+
+                <div class="paisaje__sol" aria-hidden="true"></div>
+
+                <div class="paisaje__montanas" aria-hidden="true"></div>
+
+                <div class="paisaje__arbol">
+                    <span class="arbol__destello">✦</span>
+                    <span class="arbol__copa">🌳</span>
+                    <span class="arbol__flor">🌻</span>
+                </div>
+
+                <div class="paisaje__camino" aria-hidden="true"></div>
+
+                <div class="paisaje__decoracion paisaje__flores">
+                    🌼 🌷 🌼 🌻 🌷
+                </div>
+
+                <div class="paisaje__decoracion paisaje__mariposas">
+                    🦋
+                </div>
+
+                <div class="jardin__contenido" id="estaciones"></div>
+
+            </div>
+
+            <p class="jardin__mensaje">
+                Cada rincón guarda algo bonito. Descúbrelo a tu manera.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- JavaScript principal -->
+    <script src="js/main.js" defer></script>
+    <script src="js/garden.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+
+/* =========================================
+   JARDÍN PRINCIPAL
+========================================= */
+
+.jardin {
+    min-height: 100vh;
+    padding: 55px 6% 40px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            180deg,
+            #f4cda9 0%,
+            #f6d9ae 35%,
+            #d9c99a 70%,
+            #9b9b70 100%
+        );
+    position: relative;
+}
+
+/* ENCABEZADO */
+
+.jardin__encabezado {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 35px;
+}
+
+.jardin__etiqueta {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    color: #896b40;
+}
+
+.jardin__encabezado h1 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    color: #59432d;
+    margin: 10px 0;
+}
+
+.jardin__encabezado p {
+    color: #765e45;
+    font-size: 0.95rem;
+}
+
+/* PAISAJE */
+
+.jardin__paisaje {
+    position: relative;
+    width: 100%;
+    max-width: 1250px;
+    min-height: 620px;
+    margin: auto;
+    border-radius: 30px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8d7b1 0%,
+            #eebc8c 40%,
+            #c9b17c 70%,
+            #89916a 100%
+        );
+
+    box-shadow: 0 20px 50px #59432d30;
+}
+
+/* SOL */
+
+.paisaje__sol {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: #f9e1a1;
+    top: 65px;
+    right: 16%;
+    box-shadow: 0 0 70px #ffe9aa99;
+}
+
+/* MONTAÑAS */
+
+.paisaje__montanas {
+    position: absolute;
+    width: 120%;
+    height: 280px;
+    left: -10%;
+    top: 230px;
+    background: #a4a47a;
+    border-radius: 50% 50% 0 0;
+    opacity: 0.55;
+}
+
+/* ÁRBOL CENTRAL */
+
+.paisaje__arbol {
+    position: absolute;
+    z-index: 2;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.arbol__copa {
+    font-size: clamp(5rem, 10vw, 9rem);
+    filter: drop-shadow(0 8px 8px #59432d30);
+}
+
+.arbol__flor {
+    position: absolute;
+    top: 30px;
+    right: -25px;
+    font-size: 2rem;
+}
+
+.arbol__destello {
+    position: absolute;
+    top: -20px;
+    right: 10px;
+    color: #fff3bb;
+    font-size: 2rem;
+    animation: destello 3s infinite alternate;
+}
+
+/* CAMINO */
+
+.paisaje__camino {
+    position: absolute;
+    z-index: 1;
+    width: 280px;
+    height: 420px;
+    background: #d8c39c;
+    opacity: 0.8;
+    border-radius: 50% 50% 0 0;
+    left: 50%;
+    bottom: -270px;
+    transform: translateX(-50%);
+}
+
+/* FLORES */
+
+.paisaje__decoracion {
+    position: absolute;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.paisaje__flores {
+    bottom: 35px;
+    left: 5%;
+    font-size: clamp(1.3rem, 3vw, 2.5rem);
+    letter-spacing: 10px;
+}
+
+.paisaje__mariposas {
+    top: 190px;
+    left: 20%;
+    font-size: 2rem;
+    animation: mariposa 5s ease-in-out infinite;
+}
+
+/* ESTACIONES */
+
+.jardin__contenido {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+}
+
+.estacion {
+    position: absolute;
+    width: 180px;
+    min-height: 105px;
+    padding: 15px 12px;
+    border: 1px solid #fff5d7a8;
+    border-radius: 18px;
+    background: #fff8e5d9;
+    color: #59432d;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px #59432d20;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.estacion:hover {
+    transform: translateY(-7px) scale(1.04);
+    background: #fffdf3;
+}
+
+.estacion__icono {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.estacion h3 {
+    font-family: var(--fuente-titulo);
+    font-size: 1.25rem;
+    margin-bottom: 3px;
+}
+
+.estacion p {
+    font-size: 0.72rem;
+    color: #806c51;
+}
+
+/* POSICIONES DE LAS SEIS ESTACIONES */
+
+.estacion[data-id="1"] {
+    top: 90px;
+    left: 5%;
+}
+
+.estacion[data-id="2"] {
+    top: 320px;
+    left: 8%;
+}
+
+.estacion[data-id="3"] {
+    top: 90px;
+    right: 5%;
+}
+
+.estacion[data-id="4"] {
+    top: 320px;
+    right: 8%;
+}
+
+.estacion[data-id="5"] {
+    bottom: 25px;
+    left: 29%;
+}
+
+.estacion[data-id="6"] {
+    bottom: 25px;
+    right: 29%;
+}
+
+/* MENSAJE FINAL */
+
+.jardin__mensaje {
+    text-align: center;
+    color: #59432d;
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    margin-top: 30px;
+}
+
+/* PANEL DE INTRODUCCIÓN */
+
+.estacion-introduccion {
+    position: relative;
+    z-index: 5;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: #fff8e9;
+    box-shadow: 0 10px 35px #59432d25;
+}
+
+.estacion-introduccion__numero {
+    color: #b18a40;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+}
+
+.estacion-introduccion h2 {
+    font-family: var(--fuente-titulo);
+    font-size: 2rem;
+    color: #59432d;
+    margin: 12px 0;
+}
+
+.estacion-introduccion p {
+    line-height: 1.8;
+    color: #756656;
+}
+
+.estacion-introduccion__cerrar {
+    margin-top: 20px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 30px;
+    background: #c89a36;
+    color: white;
+    cursor: pointer;
+}
+
+/* ANIMACIONES */
+
+@keyframes destello {
+    from { opacity: 0.4; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes mariposa {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(25px, -15px); }
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .jardin__paisaje {
+        min-height: 750px;
+    }
+
+    .estacion {
+        width: 155px;
+    }
+
+    .estacion[data-id="1"] { left: 3%; }
+    .estacion[data-id="2"] { left: 3%; top: 340px; }
+    .estacion[data-id="3"] { right: 3%; }
+    .estacion[data-id="4"] { right: 3%; top: 340px; }
+    .estacion[data-id="5"] { left: 10%; bottom: 35px; }
+    .estacion[data-id="6"] { right: 10%; bottom: 35px; }
+}
+
+/* MÓVILES */
+
+@media (max-width: 600px) {
+    .jardin {
+        padding: 40px 15px;
+    }
+
+    .jardin__paisaje {
+        min-height: 1050px;
+        border-radius: 20px;
+    }
+
+    .paisaje__arbol {
+        top: 110px;
+    }
+
+    .paisaje__camino {
+        height: 700px;
+        bottom: -420px;
+    }
+
+    .estacion {
+        width: 145px;
+        min-height: 110px;
+        padding: 12px 8px;
+    }
+
+    .estacion[data-id="1"] {
+        top: 320px;
+        left: 5%;
+    }
+
+    .estacion[data-id="2"] {
+        top: 320px;
+        right: 5%;
+        left: auto;
+    }
+
+    .estacion[data-id="3"] {
+        top: 480px;
+        left: 5%;
+        right: auto;
+    }
+
+    .estacion[data-id="4"] {
+        top: 480px;
+        right: 5%;
+    }
+
+    .estacion[data-id="5"] {
+        bottom: 65px;
+        left: 5%;
+    }
+
+    .estacion[data-id="6"] {
+        bottom: 65px;
+        right: 5%;
+    }
+
+    .paisaje__flores {
+        bottom: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .arbol__destello,
+    .paisaje__mariposas {
+        animation: none;
+    }
+}

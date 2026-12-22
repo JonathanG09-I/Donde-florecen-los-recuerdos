@@ -1,0 +1,461 @@
+
+/* =========================================
+   PORTADA - DONDE FLORECEN LOS RECUERDOS
+========================================= */
+
+/* 1. PORTADA PRINCIPAL */
+
+.portada {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 20px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(217, 138, 105, 0.20),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 10% 10%,
+            rgba(230, 185, 74, 0.15),
+            transparent 40%
+        ),
+        var(--crema);
+}
+
+
+/* 2. CONTENIDO CENTRAL */
+
+.portada__contenido {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    animation: aparecer 1.2s ease both;
+}
+
+.portada__etiqueta {
+    margin-bottom: 24px;
+    color: var(--verde);
+    font-size: 0.72rem;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.portada__titulo {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(3rem, 8vw, 6.2rem);
+    font-weight: 500;
+    line-height: 0.95;
+    color: var(--tinta);
+}
+
+.portada__titulo span {
+    display: block;
+    color: var(--oro);
+    font-style: italic;
+}
+
+.portada__subtitulo {
+    margin-top: 28px;
+    font-family: var(--fuente-manuscrita);
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    color: var(--verde-oscuro);
+}
+
+.portada__descripcion {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--tinta-suave);
+}
+
+
+/* 3. BOTONES */
+
+.boton-portada {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 35px;
+    padding: 14px 30px;
+
+    border: 1px solid var(--oro);
+    border-radius: 40px;
+
+    background: var(--oro);
+    color: var(--blanco);
+
+    font-family: var(--fuente-texto);
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transicion),
+        color var(--transicion),
+        transform var(--transicion),
+        box-shadow var(--transicion);
+}
+
+.boton-portada:hover {
+    background: transparent;
+    color: var(--tinta);
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-suave);
+}
+
+
+/* 4. FLORES DECORATIVAS */
+
+.portada__decoracion {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.flor {
+    position: absolute;
+    color: var(--oro);
+    opacity: 0.35;
+    font-size: 65px;
+}
+
+.flor--uno {
+    top: 12%;
+    left: 8%;
+    transform: rotate(-20deg);
+}
+
+.flor--dos {
+    bottom: 12%;
+    right: 9%;
+    font-size: 85px;
+    transform: rotate(20deg);
+}
+
+.flor--tres {
+    top: 20%;
+    right: 15%;
+    font-size: 35px;
+}
+
+
+/* 5. SOBRE */
+
+.portada__sobre {
+    display: none;
+    position: relative;
+    z-index: 3;
+    width: min(100%, 430px);
+    margin-top: 45px;
+    padding: 55px 25px 40px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #FFFDF8,
+        #F0E4CE
+    );
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+    border-radius: 5px 5px 12px 12px;
+
+    box-shadow:
+        0 15px 40px rgba(70, 58, 45, 0.12),
+        inset 0 0 30px rgba(200, 154, 54, 0.07);
+
+    animation: aparecer 0.8s ease both;
+}
+
+.portada__sobre.activo {
+    display: block;
+}
+
+.sobre__destinataria {
+    font-family: var(--fuente-manuscrita);
+    font-size: 2.6rem;
+    color: var(--tinta);
+}
+
+.sobre__sello {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 76px;
+    height: 76px;
+    margin: 25px auto;
+
+    border: 2px solid var(--oro-claro);
+    border-radius: 50%;
+
+    background: var(--oro);
+    color: var(--blanco);
+
+    font-size: 2.5rem;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(200, 154, 54, 0.3);
+
+    transition: transform var(--transicion);
+}
+
+.sobre__sello:hover {
+    transform: scale(1.1) rotate(12deg);
+}
+
+.sobre__indicacion {
+    font-family: var(--fuente-manuscrita);
+    font-size: 1.4rem;
+    color: var(--tinta-suave);
+}
+
+
+/* 6. CARTA DE BIENVENIDA */
+
+.bienvenida {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 55px 20px;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(230, 185, 74, 0.15),
+            transparent 50%
+        ),
+        var(--crema);
+}
+
+.carta {
+    position: relative;
+    width: min(100%, 760px);
+    padding: clamp(30px, 6vw, 65px);
+
+    background: var(--blanco);
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+    border-radius: 5px;
+
+    box-shadow: var(--sombra-suave);
+
+    animation: aparecer 0.9s ease both;
+}
+
+.carta__adorno {
+    text-align: center;
+    color: var(--oro);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.carta__destinataria {
+    font-family: var(--fuente-manuscrita);
+    font-size: 2rem;
+    color: var(--verde);
+    margin-bottom: 15px;
+}
+
+.carta__titulo {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 500;
+    color: var(--tinta);
+    margin-bottom: 30px;
+}
+
+.carta__texto {
+    color: var(--tinta-suave);
+    font-size: 0.95rem;
+    line-height: 2;
+}
+
+.carta__texto p {
+    margin-bottom: 18px;
+}
+
+.carta__firma {
+    margin-top: 25px;
+    font-family: var(--fuente-manuscrita);
+    font-size: 1.8rem;
+    color: var(--verde-oscuro);
+}
+
+
+/* 7. ANIMACIONES */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 8. ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 600px) {
+
+    .portada {
+        padding: 55px 22px;
+    }
+
+    .portada__etiqueta {
+        font-size: 0.65rem;
+        letter-spacing: 2.5px;
+    }
+
+    .portada__descripcion {
+        font-size: 0.82rem;
+    }
+
+    .flor {
+        font-size: 42px;
+    }
+
+    .portada__sobre {
+        margin-top: 35px;
+    }
+
+    .carta {
+        padding: 30px 23px;
+    }
+
+    .carta__texto {
+        font-size: 0.88rem;
+        line-height: 1.9;
+    }
+
+}
+
+
+/* =========================================
+   ANIMACIÓN DEL SOBRE Y SELLO DORADO
+========================================= */
+
+/* Aparición del sobre */
+
+.portada__sobre.activo {
+    animation: sobreAparecer 1s ease both;
+}
+
+@keyframes sobreAparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(35px) scale(0.94);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(-4px) scale(1.01);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Iluminación del sello */
+
+.sobre__sello {
+    position: relative;
+    isolation: isolate;
+    animation: brilloSello 3s ease-in-out infinite;
+}
+
+.sobre__sello::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border: 1px solid rgba(200, 154, 54, 0.35);
+    border-radius: 50%;
+    animation: ondaDorada 2.5s ease-out infinite;
+    z-index: -1;
+}
+
+@keyframes brilloSello {
+    0%, 100% {
+        box-shadow: 0 5px 15px rgba(200, 154, 54, 0.25);
+    }
+
+    50% {
+        box-shadow: 0 5px 28px rgba(200, 154, 54, 0.65);
+    }
+}
+
+@keyframes ondaDorada {
+    0% {
+        transform: scale(0.85);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+
+/* Efecto al pulsar el sello */
+
+.sobre__sello:active {
+    transform: scale(0.88) rotate(-10deg);
+}
+
+
+/* Salida de la portada */
+
+.portada.cerrando {
+    animation: portadaCerrar 0.7s ease forwards;
+    pointer-events: none;
+}
+
+@keyframes portadaCerrar {
+    to {
+        opacity: 0;
+        transform: scale(1.03);
+    }
+}
+
+
+/* Entrada elegante de la carta */
+
+.bienvenida {
+    animation: cartaRevelarse 1s ease both;
+}
+
+@keyframes cartaRevelarse {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
