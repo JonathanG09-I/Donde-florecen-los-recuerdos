@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="120" viewBox="0 0 420 240" role="img" aria-labelledby="title desc">
+  <title id="title">Luciernagas doradas</title>
+  <desc id="desc">Pequenas luciernagas dibujadas a mano con halos suaves color miel.</desc>
+  <defs>
+    <radialGradient id="mag01-halo">
+      <stop offset="0" stop-color="#fff3b7" stop-opacity=".82"/>
+      <stop offset=".36" stop-color="#f3cf69" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#f3cf69" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mag01-body" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0a8"/>
+      <stop offset=".55" stop-color="#e5b94f"/>
+      <stop offset="1" stop-color="#a9823c"/>
+    </linearGradient>
+    <linearGradient id="mag01-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffdf0" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#a9b58a" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M31 154c44-40 64-70 111-83m30 118c30-48 55-91 103-104m26 63c22-15 45-22 82-21" fill="none" stroke="#a6a77b" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 12" opacity=".42"/>
+
+  <g transform="translate(79 78) rotate(-18)">
+    <circle r="46" fill="url(#mag01-halo)"/>
+    <path d="M-5-5c-18-22-31-10-21 3 6 8 14 8 23 5m7-8c18-22 31-10 21 3-6 8-14 8-23 5" fill="url(#mag01-wing)" stroke="#9ba77d" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cy="3" rx="5.5" ry="12" fill="url(#mag01-body)" stroke="#8f743c" stroke-width="1.2"/>
+    <circle cy="-9" r="3.4" fill="#927343"/>
+    <path d="M-2 12q2 4 4 0" fill="none" stroke="#f4d36e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(190 49) rotate(13) scale(.76)">
+    <circle r="43" fill="url(#mag01-halo)"/>
+    <path d="M-5-5c-18-22-31-10-21 3 6 8 14 8 23 5m7-8c18-22 31-10 21 3-6 8-14 8-23 5" fill="url(#mag01-wing)" stroke="#9ba77d" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cy="3" rx="5.5" ry="12" fill="url(#mag01-body)" stroke="#8f743c" stroke-width="1.2"/>
+    <circle cy="-9" r="3.4" fill="#927343"/>
+    <path d="M-2 12q2 4 4 0" fill="none" stroke="#f4d36e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(302 130) rotate(-8) scale(.9)">
+    <circle r="43" fill="url(#mag01-halo)"/>
+    <path d="M-5-5c-18-22-31-10-21 3 6 8 14 8 23 5m7-8c18-22 31-10 21 3-6 8-14 8-23 5" fill="url(#mag01-wing)" stroke="#9ba77d" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cy="3" rx="5.5" ry="12" fill="url(#mag01-body)" stroke="#8f743c" stroke-width="1.2"/>
+    <circle cy="-9" r="3.4" fill="#927343"/>
+    <path d="M-2 12q2 4 4 0" fill="none" stroke="#f4d36e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(157 181) rotate(17) scale(.62)">
+    <circle r="42" fill="url(#mag01-halo)"/>
+    <path d="M-5-5c-18-22-31-10-21 3 6 8 14 8 23 5m7-8c18-22 31-10 21 3-6 8-14 8-23 5" fill="url(#mag01-wing)" stroke="#9ba77d" stroke-width="1.4" stroke-linecap="round"/>
+    <ellipse cy="3" rx="5.5" ry="12" fill="url(#mag01-body)" stroke="#8f743c" stroke-width="1.2"/>
+    <circle cy="-9" r="3.4" fill="#927343"/>
+    <path d="M-2 12q2 4 4 0" fill="none" stroke="#f4d36e" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

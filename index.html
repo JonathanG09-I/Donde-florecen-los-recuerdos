@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -28,11 +27,9 @@
 
 <body>
 
-    <!-- =====================================
-         PORTADA PRINCIPAL
-    ====================================== -->
-
     <main id="app">
+
+        <!-- PORTADA PRINCIPAL -->
 
         <section id="portada" class="portada">
 
@@ -85,7 +82,13 @@
                         type="button"
                         aria-label="Abrir la carta"
                     >
-                        <span aria-hidden="true">✿</span>
+                        <img
+                            src="assets/images/illustrations/correspondencia/cor-03-sello-dorado.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="58"
+                            height="58"
+                        >
                     </button>
 
                     <p class="sobre__indicacion">
@@ -99,9 +102,7 @@
         </section>
 
 
-        <!-- =====================================
-             CARTA DE BIENVENIDA
-        ====================================== -->
+        <!-- CARTA DE BIENVENIDA -->
 
         <section
             id="bienvenida"
@@ -182,42 +183,91 @@
         </section>
 
 
-        <!-- =====================================
-             JARDÍN PRINCIPAL
-        ====================================== -->
+        <!-- JARDÍN PRINCIPAL -->
 
-        
         <section id="jardin" class="jardin" hidden>
 
             <header class="jardin__encabezado">
-                <span class="jardin__etiqueta">UN LUGAR HECHO CON CARIÑO</span>
+
+                <span class="jardin__etiqueta">
+                    UN LUGAR HECHO CON CARIÑO
+                </span>
+
                 <h1>Un jardín para Rakel</h1>
-                <p>No hay un orden para descubrir los recuerdos.</p>
+
+                <p>
+                    No hay un orden para descubrir los recuerdos.
+                </p>
+
             </header>
 
             <div class="jardin__paisaje">
 
-                <div class="paisaje__sol" aria-hidden="true"></div>
+                <div
+                    class="paisaje__montanas"
+                    aria-hidden="true"
+                ></div>
 
-                <div class="paisaje__montanas" aria-hidden="true"></div>
+                <img
+                    class="paisaje__luciernagas"
+                    src="assets/images/illustrations/jardin-magico/mag-01-luciernagas.svg"
+                    alt=""
+                    aria-hidden="true"
+                    width="210"
+                    height="120"
+                >
 
-                <div class="paisaje__arbol">
-                    <span class="arbol__destello">✦</span>
-                    <span class="arbol__copa">🌳</span>
-                    <span class="arbol__flor">🌻</span>
+                <img
+                    class="paisaje__destellos"
+                    src="assets/images/illustrations/jardin-magico/mag-04-destellos.svg"
+                    alt=""
+                    aria-hidden="true"
+                    width="120"
+                    height="70"
+                >
+
+                <div
+                    class="paisaje__decoracion paisaje__flores"
+                    aria-hidden="true"
+                >
+
+                    <img
+                        class="paisaje__flor paisaje__flor--margarita"
+                        src="assets/images/illustrations/botanica/bot-02-margarita.png"
+                        alt=""
+                        width="330"
+                        height="534"
+                    >
+
+                    <img
+                        class="paisaje__flor paisaje__flor--rosa"
+                        src="assets/images/illustrations/botanica/bot-03-rosa.png"
+                        alt=""
+                        width="422"
+                        height="592"
+                    >
+
+                    <img
+                        class="paisaje__flor paisaje__flor--hojas"
+                        src="assets/images/illustrations/botanica/bot-04-ramas-hojas.png"
+                        alt=""
+                        width="270"
+                        height="611"
+                    >
+
                 </div>
 
-                <div class="paisaje__camino" aria-hidden="true"></div>
-
-                <div class="paisaje__decoracion paisaje__flores">
-                    🌼 🌷 🌼 🌻 🌷
-                </div>
-
-                <div class="paisaje__decoracion paisaje__mariposas">
+                <div
+                    class="paisaje__decoracion paisaje__mariposas"
+                    aria-hidden="true"
+                >
                     🦋
                 </div>
 
-                <div class="jardin__contenido" id="estaciones"></div>
+                <div
+                    class="jardin__contenido"
+                    id="estaciones"
+                ></div>
 
             </div>
 
@@ -227,13 +277,19 @@
 
         </section>
 
-
     </main>
 
 
-    <!-- JavaScript principal -->
+    <!-- JAVASCRIPT -->
+
     <script src="js/main.js" defer></script>
+    <script src="js/media-manager.js" defer></script>
     <script src="js/garden.js" defer></script>
+    <script src="js/chapters.js" defer></script>
+    <script src="js/audio-player.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/botiquin.js" defer></script>
+    <script src="js/surprises.js" defer></script>
 
 </body>
-</html>
+</html> 

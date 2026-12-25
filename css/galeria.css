@@ -1,0 +1,933 @@
+
+/* =========================================
+   DONDE FLORECEN LOS RECUERDOS
+   GALERÍA — DISEÑO EDITORIAL
+========================================= */
+
+.galeria {
+    position: relative;
+    z-index: 20;
+    min-height: 100vh;
+    padding: 90px 28px 100px;
+    overflow: hidden;
+    color: #463a2d;
+
+    background:
+        radial-gradient(
+            ellipse at 10% 5%,
+            rgba(230, 185, 74, 0.15),
+            transparent 32%
+        ),
+        radial-gradient(
+            ellipse at 90% 55%,
+            rgba(217, 138, 105, 0.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            180deg,
+            #f8f2e7 0%,
+            #f5ead8 55%,
+            #f7f0e2 100%
+        );
+
+    animation: galeriaAparecer 0.8s ease both;
+}
+
+.galeria::before,
+.galeria::after {
+    position: absolute;
+    content: "✿";
+    color: rgba(200, 154, 54, 0.16);
+    font-size: 110px;
+    pointer-events: none;
+}
+
+.galeria::before {
+    top: 180px;
+    left: -25px;
+    transform: rotate(-20deg);
+}
+
+.galeria::after {
+    right: -25px;
+    bottom: 180px;
+    transform: rotate(25deg);
+}
+
+.galeria__contenido {
+    position: relative;
+    z-index: 1;
+    width: min(1050px, 100%);
+    margin: 0 auto;
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.galeria__encabezado {
+    max-width: 690px;
+    margin: 0 auto 100px;
+    text-align: center;
+}
+
+.galeria__etiqueta {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #a98432;
+    font-family: "Lora", serif;
+    font-size: 0.72rem;
+    letter-spacing: 4px;
+}
+
+.galeria__encabezado h2 {
+    margin: 0 0 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3.5rem, 8vw, 5.5rem);
+    font-weight: 500;
+    line-height: 0.95;
+}
+
+.galeria__encabezado p {
+    max-width: 540px;
+    margin: 0 auto;
+    color: #786956;
+    font-family: "Lora", serif;
+    font-size: 0.95rem;
+    line-height: 2;
+}
+
+.galeria__encabezado::after {
+    display: block;
+    width: 75px;
+    height: 1px;
+    margin: 30px auto 0;
+    background: #c89a36;
+    content: "";
+}
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.galeria__seccion {
+    position: relative;
+    margin-bottom: 115px;
+}
+
+.galeria__seccion-encabezado {
+    max-width: 620px;
+    margin-bottom: 35px;
+}
+
+.galeria__seccion-encabezado h3 {
+    margin: 0 0 12px;
+    color: #514331;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1;
+}
+
+.galeria__seccion-encabezado p {
+    max-width: 540px;
+    margin: 0;
+    color: #82715d;
+    font-family: "Lora", serif;
+    font-size: 0.86rem;
+    line-height: 1.9;
+}
+
+/* =========================================
+   COMPOSICIÓN DE FOTOGRAFÍAS
+========================================= */
+
+.galeria__imagenes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+}
+
+.galeria__foto {
+    position: relative;
+    min-width: 0;
+    margin: 0;
+    padding: 11px 11px 35px;
+    overflow: hidden;
+
+    background: #fffdf8;
+    border: 1px solid rgba(200, 154, 54, 0.22);
+
+    box-shadow:
+        0 5px 12px rgba(70, 58, 45, 0.07),
+        0 16px 30px rgba(70, 58, 45, 0.09);
+
+    transform: rotate(-1.5deg);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.galeria__foto:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.galeria__foto:nth-child(3n) {
+    transform: rotate(-0.7deg);
+}
+
+.galeria__foto img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: #eadcc5;
+}
+
+/* Pequeño detalle de cinta decorativa */
+
+.galeria__foto::before {
+    position: absolute;
+    z-index: 2;
+    top: -1px;
+    left: 50%;
+    width: 65px;
+    height: 17px;
+    background: rgba(230, 185, 74, 0.28);
+    content: "";
+    transform: translateX(-50%) rotate(-2deg);
+}
+
+/* =========================================
+   PRIMERA SECCIÓN — RAKEL
+   Primera fotografía protagonista
+========================================= */
+
+#galeria-rakel .galeria__foto:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+    transform: rotate(-1deg);
+}
+
+#galeria-rakel .galeria__foto:first-child img {
+    aspect-ratio: 1.15 / 1;
+}
+
+#galeria-rakel .galeria__foto:nth-child(2) {
+    margin-top: 25px;
+}
+
+#galeria-rakel .galeria__foto:nth-child(4) {
+    margin-top: -15px;
+}
+
+/* =========================================
+   SEGUNDA SECCIÓN — LOGROS
+========================================= */
+
+#galeria-logros .galeria__imagenes {
+    display: block;
+}
+
+#galeria-logros .galeria__foto {
+    width: min(470px, 100%);
+    margin: 0 auto;
+    padding: 14px 14px 40px;
+    transform: rotate(-1deg);
+}
+
+#galeria-logros .galeria__foto img {
+    aspect-ratio: 4 / 3;
+}
+
+/* =========================================
+   TERCERA SECCIÓN — GRADUACIÓN
+========================================= */
+
+#galeria-graduacion .galeria__imagenes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 38px;
+}
+
+#galeria-graduacion .galeria__foto {
+    padding: 13px 13px 38px;
+}
+
+#galeria-graduacion .galeria__foto img {
+    aspect-ratio: 4 / 5;
+}
+
+/* =========================================
+   CUARTA SECCIÓN — RECUERDOS
+========================================= */
+
+#galeria-recuerdos .galeria__foto:first-child {
+    grid-column: span 2;
+    transform: rotate(1deg);
+}
+
+#galeria-recuerdos .galeria__foto:first-child img {
+    aspect-ratio: 1.25 / 1;
+}
+
+#galeria-recuerdos .galeria__foto:nth-child(4) {
+    margin-top: 18px;
+}
+
+#galeria-recuerdos .galeria__foto:nth-child(5) {
+    margin-top: -12px;
+}
+
+/* =========================================
+   INTERACCIONES
+========================================= */
+
+.galeria__foto:hover {
+    z-index: 3;
+    transform: translateY(-7px) rotate(0deg);
+    box-shadow:
+        0 10px 20px rgba(70, 58, 45, 0.10),
+        0 22px 38px rgba(70, 58, 45, 0.15);
+}
+
+/* =========================================
+   PIE DE GALERÍA
+========================================= */
+
+.galeria__pie {
+    max-width: 650px;
+    margin: 20px auto 0;
+    padding-top: 55px;
+    text-align: center;
+    border-top: 1px solid rgba(200, 154, 54, 0.3);
+}
+
+.galeria__pie p {
+    margin: 0 0 28px;
+    color: #786956;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.6rem, 4vw, 2.1rem);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.galeria__cerrar {
+    padding: 14px 30px;
+    border: 1px solid #c89a36;
+    border-radius: 30px;
+    background: transparent;
+    color: #66502b;
+    font-family: "Lora", serif;
+    font-size: 0.82rem;
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.galeria__cerrar:hover {
+    background: #c89a36;
+    color: #fffdf7;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   ANIMACIÓN
+========================================= */
+
+@keyframes galeriaAparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 800px) {
+
+    .galeria {
+        padding: 70px 24px 80px;
+    }
+
+    .galeria__encabezado {
+        margin-bottom: 75px;
+    }
+
+    .galeria__imagenes {
+        gap: 24px;
+    }
+
+    .galeria__seccion {
+        margin-bottom: 85px;
+    }
+}
+
+/* =========================================
+   MÓVILES
+========================================= */
+
+@media (max-width: 520px) {
+
+    .galeria {
+        padding: 55px 17px 65px;
+    }
+
+    .galeria__encabezado {
+        margin-bottom: 65px;
+    }
+
+    .galeria__etiqueta {
+        font-size: 0.65rem;
+        letter-spacing: 3px;
+    }
+
+    .galeria__encabezado h2 {
+        font-size: 3.3rem;
+    }
+
+    .galeria__encabezado p {
+        font-size: 0.84rem;
+    }
+
+    .galeria__seccion {
+        margin-bottom: 75px;
+    }
+
+    .galeria__seccion-encabezado {
+        margin-bottom: 25px;
+    }
+
+    .galeria__seccion-encabezado h3 {
+        font-size: 2.5rem;
+    }
+
+    .galeria__seccion-encabezado p {
+        font-size: 0.8rem;
+    }
+
+    .galeria__imagenes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    .galeria__foto {
+        padding: 7px 7px 24px;
+    }
+
+    .galeria__foto::before {
+        width: 48px;
+        height: 13px;
+    }
+
+    .galeria__foto img {
+        aspect-ratio: 3 / 4;
+    }
+
+    #galeria-rakel .galeria__foto:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    #galeria-rakel .galeria__foto:first-child img {
+        aspect-ratio: 4 / 3;
+    }
+
+    #galeria-rakel .galeria__foto:nth-child(2) {
+        margin-top: 0;
+    }
+
+    #galeria-rakel .galeria__foto:nth-child(4) {
+        margin-top: 0;
+    }
+
+    #galeria-graduacion .galeria__imagenes {
+        gap: 18px;
+    }
+
+    #galeria-graduacion .galeria__foto {
+        padding: 8px 8px 25px;
+    }
+
+    #galeria-recuerdos .galeria__foto:first-child {
+        grid-column: span 2;
+    }
+
+    #galeria-recuerdos .galeria__foto:first-child img {
+        aspect-ratio: 4 / 3;
+    }
+
+    #galeria-recuerdos .galeria__foto:nth-child(4),
+    #galeria-recuerdos .galeria__foto:nth-child(5) {
+        margin-top: 0;
+    }
+
+    .galeria__pie {
+        padding-top: 38px;
+    }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .galeria,
+    .galeria__foto,
+    .galeria__cerrar {
+        animation: none;
+        transition: none;
+    }
+}
+
+
+/* =========================================
+   GALERÍA — AJUSTE DE COMPOSICIÓN V3
+========================================= */
+
+/* Separación editorial entre secciones */
+
+.galeria__seccion {
+    padding-bottom: 55px;
+    border-bottom: 1px solid rgba(200, 154, 54, 0.22);
+}
+
+.galeria__seccion:last-child {
+    border-bottom: none;
+}
+
+/* Encabezados con detalle ornamental */
+
+.galeria__seccion-encabezado::before {
+    display: block;
+    width: 35px;
+    height: 2px;
+    margin-bottom: 17px;
+    background: #c89a36;
+    content: "";
+}
+
+/* Fotografías más naturales */
+
+.galeria__foto {
+    border-radius: 2px;
+    box-shadow:
+        0 3px 8px rgba(70, 58, 45, 0.06),
+        0 12px 24px rgba(70, 58, 45, 0.09);
+}
+
+.galeria__foto img {
+    border-radius: 1px;
+}
+
+/* Primera sección: composición equilibrada */
+
+#galeria-rakel .galeria__imagenes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+#galeria-rakel .galeria__foto:first-child {
+    grid-column: 1 / -1;
+    grid-row: auto;
+}
+
+#galeria-rakel .galeria__foto:first-child img {
+    aspect-ratio: 16 / 9;
+}
+
+#galeria-rakel .galeria__foto:nth-child(2),
+#galeria-rakel .galeria__foto:nth-child(4) {
+    margin-top: 0;
+}
+
+/* Graduación: fotografías protagonistas */
+
+#galeria-graduacion .galeria__foto img {
+    aspect-ratio: 4 / 5;
+}
+
+/* Recuerdos: collage equilibrado */
+
+#galeria-recuerdos .galeria__imagenes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+#galeria-recuerdos .galeria__foto:first-child {
+    grid-column: 1 / -1;
+}
+
+#galeria-recuerdos .galeria__foto:first-child img {
+    aspect-ratio: 16 / 9;
+}
+
+#galeria-recuerdos .galeria__foto:nth-child(4),
+#galeria-recuerdos .galeria__foto:nth-child(5) {
+    margin-top: 0;
+}
+
+/* Ajustes para móviles */
+
+@media (max-width: 520px) {
+
+    .galeria__seccion {
+        padding-bottom: 40px;
+        margin-bottom: 55px;
+    }
+
+    .galeria__imagenes {
+        gap: 18px;
+    }
+
+    #galeria-rakel .galeria__imagenes,
+    #galeria-recuerdos .galeria__imagenes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    #galeria-rakel .galeria__foto:first-child img,
+    #galeria-recuerdos .galeria__foto:first-child img {
+        aspect-ratio: 16 / 10;
+    }
+
+    #galeria-rakel .galeria__foto,
+    #galeria-recuerdos .galeria__foto {
+        align-self: start;
+    }
+}
+
+
+/* =========================================
+   GALERÍA — DETALLES DE DIARIO ARTESANAL
+========================================= */
+
+/* Anotaciones manuscritas */
+
+.galeria__seccion-encabezado {
+    position: relative;
+}
+
+.galeria__seccion-encabezado::after {
+    display: block;
+    margin-top: 13px;
+    color: #a98432;
+    font-family: "Caveat", cursive;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    transform: rotate(-2deg);
+}
+
+#galeria-rakel .galeria__seccion-encabezado::after {
+    content: "Un poquito de luz en estas páginas...";
+}
+
+#galeria-logros .galeria__seccion-encabezado::after {
+    content: "Cada paso cuenta. Cada logro también.";
+}
+
+#galeria-graduacion .galeria__seccion-encabezado::after {
+    content: "Y llegó el momento de celebrar.";
+}
+
+#galeria-recuerdos .galeria__seccion-encabezado::after {
+    content: "Pequeños instantes, grandes recuerdos.";
+}
+
+/* Detalles florales discretos */
+
+.galeria__seccion::after {
+    position: absolute;
+    right: 5px;
+    bottom: 8px;
+    color: rgba(200, 154, 54, 0.35);
+    font-family: serif;
+    font-size: 1.8rem;
+    content: "✿";
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+/* Textura visual de las fotografías */
+
+.galeria__foto {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.45),
+            transparent 45%
+        );
+}
+
+/* Pequeño detalle en el encabezado principal */
+
+.galeria__encabezado::before {
+    display: block;
+    margin-bottom: 16px;
+    color: #c89a36;
+    font-size: 1.4rem;
+    content: "✿";
+}
+
+/* Ajustes para móviles */
+
+@media (max-width: 520px) {
+
+    .galeria__seccion-encabezado::after {
+        font-size: 1.2rem;
+    }
+
+    .galeria__seccion::after {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* =========================================
+   FRASES DE LAS FOTOGRAFÍAS
+========================================= */
+
+.galeria__frase {
+    display: block;
+    width: 100%;
+    padding: 13px 9px 10px;
+
+    color: #66543f;
+
+    font-family: "Caveat", cursive;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.3;
+
+    text-align: center;
+}
+
+/* TABLETS Y MÓVILES */
+
+@media (max-width: 600px) {
+
+    .galeria__frase {
+        padding: 10px 6px 8px;
+        font-size: 1.1rem;
+        line-height: 1.25;
+    }
+
+}
+
+
+/* =========================================
+   LIGHTBOX — FOTOGRAFÍAS AMPLIADAS
+========================================= */
+
+.galeria__foto {
+    cursor: pointer;
+}
+
+.galeria__foto:focus-visible {
+    outline: 2px solid #c89a36;
+    outline-offset: 5px;
+}
+
+.galeria__lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    padding: 35px 70px;
+
+    background: rgba(35, 29, 23, 0.94);
+    backdrop-filter: blur(8px);
+
+    animation: lightboxAparecer 0.25s ease;
+}
+
+.lightbox__contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    gap: 15px;
+}
+
+.lightbox__imagen {
+    display: block;
+
+    max-width: 100%;
+    max-height: 72vh;
+
+    object-fit: contain;
+
+    border: 9px solid #f7f0e2;
+    border-bottom-width: 16px;
+
+    border-radius: 3px;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox__frase {
+    max-width: 650px;
+    margin: 0;
+
+    color: #f7f0e2;
+
+    font-family: "Caveat", cursive;
+    font-size: 1.7rem;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.lightbox__contador {
+    color: #d9c7a5;
+    font-family: "Lora", serif;
+    font-size: 0.85rem;
+}
+
+/* BOTONES */
+
+.lightbox__cerrar,
+.lightbox__anterior,
+.lightbox__siguiente {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(247, 240, 226, 0.35);
+    border-radius: 50%;
+
+    background: rgba(247, 240, 226, 0.12);
+    color: #f7f0e2;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.lightbox__cerrar:hover,
+.lightbox__anterior:hover,
+.lightbox__siguiente:hover {
+    background: rgba(230, 185, 74, 0.3);
+    transform: scale(1.08);
+}
+
+.lightbox__cerrar {
+    position: absolute;
+    top: 22px;
+    right: 25px;
+
+    width: 44px;
+    height: 44px;
+
+    font-size: 2rem;
+}
+
+.lightbox__anterior,
+.lightbox__siguiente {
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    font-size: 1.4rem;
+}
+
+.lightbox__anterior:disabled,
+.lightbox__siguiente:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+/* ANIMACIÓN */
+
+@keyframes lightboxAparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   RESPONSIVE — LIGHTBOX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .galeria__lightbox {
+        gap: 8px;
+        padding: 65px 10px 25px;
+    }
+
+    .lightbox__contenido {
+        max-height: 85vh;
+        gap: 12px;
+    }
+
+    .lightbox__imagen {
+        max-width: 100%;
+        max-height: 65vh;
+
+        border-width: 6px;
+        border-bottom-width: 12px;
+    }
+
+    .lightbox__frase {
+        font-size: 1.35rem;
+        padding: 0 5px;
+    }
+
+    .lightbox__anterior,
+    .lightbox__siguiente {
+        width: 34px;
+        height: 34px;
+        font-size: 1rem;
+    }
+
+    .lightbox__cerrar {
+        top: 14px;
+        right: 14px;
+
+        width: 38px;
+        height: 38px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .galeria__lightbox {
+        animation: none;
+    }
+
+    .lightbox__cerrar,
+    .lightbox__anterior,
+    .lightbox__siguiente {
+        transition: none;
+    }
+
+}

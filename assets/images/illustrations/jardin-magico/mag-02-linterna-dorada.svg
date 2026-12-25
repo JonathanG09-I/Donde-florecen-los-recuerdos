@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="180" viewBox="0 0 280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Linterna dorada artesanal</title>
+  <desc id="desc">Linterna de papel color crema con marco dorado, detalles salvia y luz calida.</desc>
+  <defs>
+    <radialGradient id="mag02-glow">
+      <stop stop-color="#ffe9a0" stop-opacity=".64"/>
+      <stop offset=".52" stop-color="#f4d278" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#f4d278" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mag02-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff9df" stop-opacity=".94"/>
+      <stop offset=".46" stop-color="#f2d88d" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#dfb95d" stop-opacity=".76"/>
+    </linearGradient>
+    <linearGradient id="mag02-frame" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9d793b"/>
+      <stop offset=".5" stop-color="#e5c26c"/>
+      <stop offset="1" stop-color="#9d793b"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="140" cy="177" rx="112" ry="145" fill="url(#mag02-glow)"/>
+  <path d="M112 91c2-32 12-49 28-49s26 17 28 49" fill="none" stroke="#9a783e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M124 83c3-18 9-27 16-27s13 9 16 27" fill="none" stroke="#e2bd68" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M111 96c-9 8-17 22-18 39l-8 91c-1 18 6 31 20 39l35 18 35-18c14-8 21-21 20-39l-8-91c-1-17-9-31-18-39-18 9-40 9-58 0Z" fill="url(#mag02-paper)" stroke="url(#mag02-frame)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 128c28 12 64 12 92 0m-97 84c31 13 71 13 102 0" fill="none" stroke="#a2864e" stroke-width="2.5" stroke-linecap="round" opacity=".62"/>
+  <path d="M107 101c-5 42-6 99-4 145m71-145c5 42 6 99 4 145" fill="none" stroke="#a77e3c" stroke-width="2.4" stroke-linecap="round" opacity=".64"/>
+  <path d="M140 115c-18 19-18 46 0 70 18-24 18-51 0-70Z" fill="#f9e7a9" fill-opacity=".62" stroke="#9ba27a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M140 129v39m-8-18 8 7 8-7" fill="none" stroke="#b28e4b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M107 265h66l-8 19-25 13-25-13-8-19Z" fill="#d6b35f" fill-opacity=".88" stroke="#92713b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M140 297v18m-7-10 7 8 7-8" fill="none" stroke="#a78a4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="140" cy="322" r="3.5" fill="#d8b755"/>
+  <path d="M91 111q-7 9-8 21m106-21q7 9 8 21" fill="none" stroke="#fff4c9" stroke-width="2" stroke-linecap="round" opacity=".76"/>
+</svg>

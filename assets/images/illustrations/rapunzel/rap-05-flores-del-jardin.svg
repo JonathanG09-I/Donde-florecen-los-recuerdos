@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="110" viewBox="0 0 380 220" role="img" aria-labelledby="rap05-title rap05-desc">
+  <title id="rap05-title">Flores doradas del jardin</title>
+  <desc id="rap05-desc">Pequeno grupo decorativo de flores silvestres doradas y hojas verde salvia.</desc>
+  <defs>
+    <linearGradient id="rap05-petal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0ad"/>
+      <stop offset=".55" stop-color="#e6bf58"/>
+      <stop offset="1" stop-color="#b88b38"/>
+    </linearGradient>
+    <linearGradient id="rap05-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c4c69a"/>
+      <stop offset="1" stop-color="#75815d"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M188 201q2-62 4-113m-4 76q-36-39-68-30m69 12q33-41 66-34m-64 61q-33-29-60-21m61 1q35-30 64-19m-67 62q-42-25-77-12m80-9q40-25 76-12" fill="none" stroke="#74805d" stroke-width="3.2" stroke-linecap="round"/>
+
+  <path d="M125 164q-37-38-61-23 21 37 60 34m35-37q22-43 49-35-9 39-44 49m-24 52q-35-26-62-13 19 32 58 27m67-30q30-34 58-23-15 34-52 39m-29-50q35-29 62-14-20 31-57 32" fill="url(#rap05-leaf)" stroke="#6f7c57" stroke-width="1.8" stroke-linejoin="round"/>
+
+  <g transform="translate(126 75)" fill="url(#rap05-petal)" stroke="#a5813d" stroke-width="1.5">
+    <ellipse cy="-16" rx="8" ry="17"/>
+    <ellipse cy="-16" rx="8" ry="17" transform="rotate(60)"/>
+    <ellipse cy="-16" rx="8" ry="17" transform="rotate(120)"/>
+    <ellipse cy="-16" rx="8" ry="17" transform="rotate(180)"/>
+    <ellipse cy="-16" rx="8" ry="17" transform="rotate(240)"/>
+    <ellipse cy="-16" rx="8" ry="17" transform="rotate(300)"/>
+    <circle r="9" fill="#d3a94d" stroke="#98743b"/>
+  </g>
+  <g transform="translate(194 48) scale(.8)" fill="url(#rap05-petal)" stroke="#a5813d" stroke-width="1.5">
+    <ellipse cy="-15" rx="7" ry="15"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(72)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(144)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(216)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(288)"/>
+    <circle r="8" fill="#d3a94d" stroke="#98743b"/>
+  </g>
+  <g transform="translate(260 82) scale(.68)" fill="url(#rap05-petal)" stroke="#a5813d" stroke-width="1.5">
+    <ellipse cy="-15" rx="7" ry="15"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(72)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(144)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(216)"/>
+    <ellipse cy="-15" rx="7" ry="15" transform="rotate(288)"/>
+    <circle r="8" fill="#d3a94d" stroke="#98743b"/>
+  </g>
+
+  <path d="M85 119q-10-9-20-7m146-38q8-9 17-8m39 20q10-7 17-5" fill="none" stroke="#fff0b1" stroke-width="2" stroke-linecap="round" opacity=".76"/>
+</svg>

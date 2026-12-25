@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="160" viewBox="0 0 420 320" role="img" aria-labelledby="cor06-title cor06-desc">
+  <title id="cor06-title">Carta con flores</title>
+  <desc id="cor06-desc">Nota desplegada en papel crema acompanada por una pequena rama de flores coral y salvia.</desc>
+  <defs>
+    <linearGradient id="cor06-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffdf3"/>
+      <stop offset=".65" stop-color="#f5e8ce"/>
+      <stop offset="1" stop-color="#e7d2ae"/>
+    </linearGradient>
+    <linearGradient id="cor06-petal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5c3a9"/>
+      <stop offset="1" stop-color="#cf8065"/>
+    </linearGradient>
+    <linearGradient id="cor06-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c4c69b"/>
+      <stop offset="1" stop-color="#78855f"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M49 55q2-14 17-14l226 9q16 1 17 16l-9 179q-1 15-16 15L55 250q-15-1-15-16Z" fill="#806947" opacity=".1" transform="translate(4 8)"/>
+  <path d="M49 55q2-14 17-14l226 9q16 1 17 16l-9 179q-1 15-16 15L55 250q-15-1-15-16Z" fill="url(#cor06-paper)" stroke="#b6955d" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="m65 56 6 187m223-169-9 157" fill="none" stroke="#c4a66d" stroke-width="1.5" stroke-linecap="round" opacity=".42"/>
+  <path d="M92 212q38-45 78-86m-53 59q-16-19-35-18m58-9q-2-23 11-40m-27 58q23 3 39-7" fill="none" stroke="#73815e" stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="url(#cor06-petal)" stroke="#aa7058" stroke-width="1.2">
+    <ellipse cx="116" cy="166" rx="7" ry="12" transform="rotate(-42 116 166)"/>
+    <ellipse cx="129" cy="155" rx="7" ry="12" transform="rotate(9 129 155)"/>
+    <ellipse cx="137" cy="169" rx="7" ry="12" transform="rotate(58 137 169)"/>
+    <ellipse cx="124" cy="179" rx="7" ry="12" transform="rotate(122 124 179)"/>
+    <ellipse cx="111" cy="177" rx="7" ry="12" transform="rotate(168 111 177)"/>
+    <ellipse cx="160" cy="135" rx="5.5" ry="10" transform="rotate(-35 160 135)"/>
+    <ellipse cx="171" cy="128" rx="5.5" ry="10" transform="rotate(18 171 128)"/>
+    <ellipse cx="174" cy="141" rx="5.5" ry="10" transform="rotate(72 174 141)"/>
+    <ellipse cx="162" cy="147" rx="5.5" ry="10" transform="rotate(135 162 147)"/>
+    <ellipse cx="153" cy="143" rx="5.5" ry="10" transform="rotate(172 153 143)"/>
+  </g>
+  <g fill="#d7b75f" stroke="#9b824d" stroke-width="1">
+    <circle cx="123" cy="170" r="5"/>
+    <circle cx="163" cy="138" r="4"/>
+  </g>
+  <path d="M108 186q-13-18-24-17 3 16 24 22m48-57q-2-17 8-24 8 14 0 28m-19 27q17 2 27-6-11-10-24-6" fill="url(#cor06-leaf)" stroke="#78815e" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M235 220q25 5 45 1" fill="none" stroke="#d2b87d" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+  <path d="M62 53q4-5 11-4m221 18q2 7 0 12m-235 162q2 8 9 9" fill="none" stroke="#fffdf4" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+</svg>

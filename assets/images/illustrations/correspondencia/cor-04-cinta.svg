@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="90" viewBox="0 0 320 180" role="img" aria-labelledby="cor04-title cor04-desc">
+  <title id="cor04-title">Lazo artesanal</title>
+  <desc id="cor04-desc">Lazo de cinta suave en tonos crema y coral con pliegues dorados dibujados a mano.</desc>
+  <defs>
+    <linearGradient id="cor04-ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f7e6c1"/>
+      <stop offset=".48" stop-color="#e9bd83"/>
+      <stop offset="1" stop-color="#d98a69"/>
+    </linearGradient>
+    <linearGradient id="cor04-highlight" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff8e5" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff8e5" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M139 85c-31-39-73-53-101-31-23 18 1 51 47 50 20 0 39-6 57-12-20 16-37 38-35 55 2 20 30 19 47-2 10-12 15-30 13-51Z" fill="url(#cor04-ribbon)" stroke="#a77e4c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M181 84c31-39 73-52 101-30 23 18-1 51-47 50-20 0-39-6-57-12 20 16 37 38 35 55-2 20-30 19-47-2-10-12-15-30-13-51Z" fill="url(#cor04-ribbon)" stroke="#a77e4c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M144 91c-26-23-58-35-82-31m115 31c27-23 58-35 83-31M137 117c-12 12-20 24-23 36m109-36c12 12 20 24 23 36" fill="none" stroke="url(#cor04-highlight)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M144 81q15-9 32-1l12 27q-14 18-33 17-17-2-26-17Z" fill="#d9aa69" stroke="#9f7745" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M155 83q8 10 11 35m-17-31q-1 12 6 28" fill="none" stroke="#f8e8c8" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+  <path d="m110 129-18 36 22-7 15 14 12-40m67-3 18 36-22-7-15 14-12-40" fill="#d8b56d" stroke="#a77e4c" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

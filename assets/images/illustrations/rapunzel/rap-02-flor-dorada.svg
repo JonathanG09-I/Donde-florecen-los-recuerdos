@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="140" viewBox="0 0 240 280" role="img" aria-labelledby="rap02-title rap02-desc">
+  <title id="rap02-title">Flor dorada luminosa</title>
+  <desc id="rap02-desc">Flor original de petalos dorados con hojas salvia y un centro de luz suave.</desc>
+  <defs>
+    <radialGradient id="rap02-heart">
+      <stop stop-color="#fff5c8" stop-opacity=".92"/>
+      <stop offset=".56" stop-color="#edcb68" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#bd8e3b" stop-opacity=".24"/>
+    </radialGradient>
+    <linearGradient id="rap02-petal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff1ad"/>
+      <stop offset=".5" stop-color="#eac65c"/>
+      <stop offset="1" stop-color="#bc8d35"/>
+    </linearGradient>
+    <linearGradient id="rap02-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c6c99b"/>
+      <stop offset="1" stop-color="#74805d"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M119 144q-8 45-3 106m3-54q-29-24-52-12 15 28 52 28m2-42q28-26 53-14-15 28-52 30" fill="none" stroke="#77835d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M115 194q-31-29-51-14 17 29 50 29m12-34q25-28 48-19-10 29-44 36" fill="url(#rap02-leaf)" stroke="#6f7b57" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M119 136q-3 33-2 66" fill="none" stroke="#a8ae7a" stroke-width="2.2" stroke-linecap="round" opacity=".76"/>
+
+  <g transform="translate(120 105)">
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(0)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(45)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(90)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(135)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(180)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(225)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(270)"/>
+    <ellipse cy="-43" rx="18" ry="43" fill="url(#rap02-petal)" stroke="#9e7939" stroke-width="2" transform="rotate(315)"/>
+    <circle r="23" fill="url(#rap02-heart)" stroke="#a8833d" stroke-width="2"/>
+    <circle r="10" fill="#f4d77e" fill-opacity=".7"/>
+    <g fill="#fff3c4" opacity=".8">
+      <circle cx="-10" cy="-6" r="2"/>
+      <circle cx="8" cy="-11" r="1.8"/>
+      <circle cx="11" cy="7" r="2.2"/>
+      <circle cx="-7" cy="11" r="1.7"/>
+    </g>
+  </g>
+</svg>

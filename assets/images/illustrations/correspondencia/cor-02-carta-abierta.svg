@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="130" viewBox="0 0 360 260" role="img" aria-labelledby="cor02-title cor02-desc">
+  <title id="cor02-title">Carta abierta</title>
+  <desc id="cor02-desc">Hoja crema desplegada con un pliegue visible y esquinas suaves, sin texto ni renglones.</desc>
+  <defs>
+    <linearGradient id="cor02-sheet" x1="0" y1="0" x2=".92" y2="1">
+      <stop stop-color="#fffdf4"/>
+      <stop offset=".58" stop-color="#f7edd8"/>
+      <stop offset="1" stop-color="#e8d5b2"/>
+    </linearGradient>
+    <linearGradient id="cor02-fold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7bf8c" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ad8a4e" stop-opacity=".32"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M47 28q9-5 19-1l233 14q13 1 14 14l-15 158q-1 12-14 13L47 211q-13-1-13-14L39 42q1-10 8-14Z" fill="#8e7652" opacity=".1" transform="translate(4 7)"/>
+  <path d="M47 28q9-5 19-1l233 14q13 1 14 14l-15 158q-1 12-14 13L47 211q-13-1-13-14L39 42q1-10 8-14Z" fill="url(#cor02-sheet)" stroke="#b99b60" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="m62 31 13 180m-36-39 258 15" fill="none" stroke="#c6aa72" stroke-width="1.6" stroke-linecap="round" opacity=".46"/>
+  <path d="m62 31 44 11-32 28Z" fill="url(#cor02-fold)" stroke="#b99b60" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m76 69 27-26 3 35q-14-7-30-9Z" fill="#fffaf0" fill-opacity=".56"/>
+  <path d="M51 38q4-4 10-3m238 22q2 7 0 13M42 191q1 7 8 10m229 20q8 0 12-6" fill="none" stroke="#fffdf5" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <path d="M122 218q46 5 87 5" fill="none" stroke="#d4bb83" stroke-width="1.3" stroke-linecap="round" opacity=".45"/>
+</svg>

@@ -1,0 +1,292 @@
+
+/* =========================================
+   JARDÍN — DISEÑO RESPONSIVE
+========================================= */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .jardin {
+        padding: 40px 18px 55px;
+    }
+
+    .jardin__paisaje {
+        min-height: 850px;
+    }
+
+    .estacion {
+        width: 165px;
+    }
+
+    .estacion[data-id="1"] {
+        left: 3%;
+    }
+
+    .estacion[data-id="3"] {
+        right: 3%;
+    }
+
+    .paisaje__arbol {
+        top: 250px;
+    }
+
+    .paisaje__camino {
+        width: 190px;
+    }
+}
+
+
+/* =========================================
+   TELÉFONOS — JARDÍN VERTICAL
+========================================= */
+
+@media (max-width: 600px) {
+
+    .jardin {
+        padding: 30px 12px 40px;
+    }
+
+    /* ENCABEZADO */
+
+    .jardin__encabezado {
+        margin-bottom: 22px;
+    }
+
+    .jardin__etiqueta {
+        font-size: 0.62rem;
+        letter-spacing: 2px;
+    }
+
+    .jardin__encabezado h1 {
+        font-size: 2.35rem;
+        line-height: 1.08;
+    }
+
+    .jardin__encabezado p {
+        font-size: 0.82rem;
+        padding: 0 8px;
+    }
+
+    /* PAISAJE */
+
+    .jardin__paisaje {
+        min-height: 1000px;
+        border-radius: 18px;
+    }
+
+    /* SOL */
+
+    .paisaje__sol {
+        width: 105px;
+        height: 105px;
+        top: 65px;
+    }
+
+    /* MONTAÑAS */
+
+    .paisaje__montanas {
+        top: 175px;
+        height: 190px;
+    }
+
+    /* ÁRBOL */
+
+    .paisaje__arbol {
+        top: 205px;
+        width: 200px;
+        height: 230px;
+    }
+
+    .arbol__copa {
+        width: 110px;
+        height: 110px;
+        margin-top: 25px;
+    }
+
+    .paisaje__arbol::after {
+        height: 105px;
+        width: 27px;
+    }
+
+    .arbol__flor {
+        top: 48px;
+        right: 20px;
+        font-size: 1.8rem;
+    }
+
+    .arbol__luz {
+        width: 190px;
+        height: 190px;
+    }
+
+    .arbol__destello {
+        font-size: 1.6rem;
+    }
+
+    /* CAMINO */
+
+    .paisaje__camino {
+        width: 150px;
+        height: 650px;
+        bottom: -80px;
+    }
+
+    /* DECORACIONES */
+
+    .paisaje__flores {
+        bottom: 15px;
+        left: 3%;
+        font-size: 1.4rem;
+        letter-spacing: 4px;
+    }
+
+    .paisaje__mariposas {
+        top: 145px;
+        right: 9%;
+        font-size: 1.5rem;
+    }
+
+    /* TARJETAS */
+
+    .estacion {
+        width: 44%;
+        min-height: 105px;
+        padding: 12px 7px;
+        border-radius: 15px;
+    }
+
+    .estacion__icono {
+        font-size: 1.55rem;
+        margin-bottom: 5px;
+    }
+
+    .estacion h3 {
+        font-size: 1.17rem;
+        line-height: 1.1;
+    }
+
+    .estacion p {
+        font-size: 0.65rem;
+        line-height: 1.3;
+    }
+
+    /* PRIMERA FILA */
+
+    .estacion[data-id="1"] {
+        top: 40px;
+        left: 4%;
+        right: auto;
+    }
+
+    .estacion[data-id="2"] {
+        top: 40px;
+        right: 4%;
+        left: auto;
+        transform: none;
+    }
+
+    /* SEGUNDA FILA */
+
+    .estacion[data-id="3"] {
+        top: 430px;
+        left: 4%;
+        right: auto;
+        bottom: auto;
+    }
+
+    .estacion[data-id="4"] {
+        top: 430px;
+        right: 4%;
+        left: auto;
+        bottom: auto;
+    }
+
+    /* TERCERA FILA */
+
+    .estacion[data-id="5"] {
+        top: 790px;
+        left: 4%;
+        right: auto;
+        bottom: auto;
+        transform: none;
+    }
+
+    .estacion[data-id="6"] {
+        top: 790px;
+        right: 4%;
+        left: auto;
+        bottom: auto;
+    }
+
+    /* INTERACCIÓN TÁCTIL */
+
+    .estacion:hover {
+        transform: none;
+    }
+
+    .estacion:active {
+        transform: scale(0.97);
+    }
+
+    .estacion[data-id="2"]:active,
+    .estacion[data-id="5"]:active {
+        transform: scale(0.97);
+    }
+
+    /* MENSAJE */
+
+    .jardin__mensaje {
+        font-size: 1.35rem;
+        padding: 0 12px;
+    }
+
+    /* PANELES */
+
+    .estacion-introduccion {
+        margin: 22px 5px;
+        padding: 25px 18px;
+    }
+
+    .estacion-introduccion h2 {
+        font-size: 1.9rem;
+    }
+
+    .arbol-dedicatoria {
+        margin: 20px 5px;
+        padding: 24px 18px;
+    }
+}
+
+/* =========================================
+   TELÉFONOS PEQUEÑOS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .jardin__encabezado h1 {
+        font-size: 2.15rem;
+    }
+
+    .jardin__paisaje {
+        min-height: 960px;
+    }
+
+    .estacion {
+        width: 44%;
+        min-height: 100px;
+        padding: 10px 5px;
+    }
+
+    .estacion h3 {
+        font-size: 1.05rem;
+    }
+
+    .estacion p {
+        font-size: 0.6rem;
+    }
+
+    .estacion[data-id="5"],
+    .estacion[data-id="6"] {
+        top: 750px;
+    }
+}

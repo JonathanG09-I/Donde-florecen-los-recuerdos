@@ -1,0 +1,2627 @@
+
+/* =========================================
+   CAPÍTULOS — DONDE FLORECEN LOS RECUERDOS
+   Diseño editorial / Diario artesanal
+========================================= */
+
+/* =========================================
+   ESTRUCTURA GENERAL
+========================================= */
+
+.capitulo-panel {
+    position: relative;
+    width: min(950px, calc(100% - 32px));
+    margin: 45px auto;
+    padding: 55px 65px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(230, 185, 74, 0.17),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #fffdf7 0%,
+            #f8f0df 55%,
+            #f5ead5 100%
+        );
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+    border-radius: 5px;
+
+    box-shadow:
+        0 25px 65px rgba(70, 58, 45, 0.15),
+        inset 0 0 60px rgba(200, 154, 54, 0.045);
+
+    color: #463a2d;
+    animation: aparecerCapitulo 0.7s ease both;
+}
+
+.capitulo-panel::after {
+    content: "✦";
+    position: absolute;
+    top: 17px;
+    right: 24px;
+
+    color: #c89a36;
+    font-size: 1.1rem;
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+.capitulo-panel__contenido {
+    max-width: 780px;
+    margin: auto;
+}
+
+.capitulo-panel__numero {
+    position: relative;
+    display: block;
+    margin-bottom: 15px;
+
+    color: #b28b43;
+    font-family: "Lora", serif;
+    font-size: 0.72rem;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.capitulo-panel__numero::before,
+.capitulo-panel__numero::after {
+    content: "—";
+    margin: 0 10px;
+    color: #c89a36;
+}
+
+.capitulo-panel h2 {
+    margin: 0;
+
+    color: #98712c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 500;
+    text-align: center;
+}
+
+.capitulo-panel__descripcion {
+    max-width: 620px;
+    margin: 15px auto 45px;
+
+    color: #81715e;
+    font-family: "Lora", serif;
+    font-size: 0.98rem;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* Botón volver */
+
+.capitulo-panel__cerrar {
+    display: block;
+    margin: 50px auto 0;
+    padding: 13px 28px;
+
+    border: 1px solid #c89a36;
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.2);
+    color: #98712c;
+
+    font-family: "Lora", serif;
+    font-size: 0.88rem;
+    letter-spacing: 0.4px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        color 0.3s ease;
+}
+
+.capitulo-panel__cerrar:hover {
+    background: #c89a36;
+    color: #fffaf0;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(152, 113, 44, 0.18);
+}
+
+/* Animación general */
+
+@keyframes aparecerCapitulo {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   CAPÍTULO 1 — NUESTRA HISTORIA
+   Diseño editorial
+========================================= */
+
+.historia {
+    margin-top: 35px;
+}
+
+/* Encabezado */
+
+.historia__encabezado {
+    position: relative;
+    padding: 48px 30px 42px;
+    margin-bottom: 65px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.55),
+            rgba(255, 255, 255, 0.12)
+        );
+
+    border-top: 1px solid rgba(200, 154, 54, 0.3);
+    border-bottom: 1px solid rgba(200, 154, 54, 0.3);
+
+    text-align: center;
+}
+
+.historia__encabezado::before {
+    content: "❀";
+    display: block;
+    margin-bottom: 18px;
+
+    color: #c89a36;
+    font-size: 1.7rem;
+}
+
+.historia__etiqueta {
+    color: #b28b43;
+    font-family: "Lora", serif;
+    font-size: 0.65rem;
+    letter-spacing: 4px;
+}
+
+.historia__encabezado h3 {
+    margin: 20px 0 15px;
+
+    color: #98712c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.1rem, 5vw, 2.8rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.historia__encabezado p {
+    max-width: 580px;
+    margin: auto;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.96rem;
+    line-height: 2;
+}
+
+/* Momentos */
+
+.historia__momento {
+    position: relative;
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 25px;
+
+    margin: 55px 0;
+    padding-bottom: 15px;
+
+    align-items: start;
+}
+
+/* Conector entre momentos */
+
+.historia__momento:not(:last-of-type)::after {
+    content: "";
+    position: absolute;
+
+    left: 27px;
+    top: 65px;
+    bottom: -45px;
+
+    width: 1px;
+
+    background: linear-gradient(
+        180deg,
+        #c89a36,
+        rgba(200, 154, 54, 0.12)
+    );
+}
+
+/* Números */
+
+.historia__numero {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    border: 1px solid #c89a36;
+    border-radius: 50%;
+
+    background: #faf3e5;
+    color: #a47c32;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+
+    box-shadow: 0 0 0 7px rgba(230, 185, 74, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.historia__momento:hover .historia__numero {
+    transform: rotate(-8deg) scale(1.06);
+}
+
+.historia__subtitulo {
+    display: inline-block;
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid rgba(200, 154, 54, 0.4);
+
+    color: #b28b43;
+    font-family: "Lora", serif;
+    font-size: 0.68rem;
+    letter-spacing: 2.5px;
+}
+
+.historia__momento h3 {
+    margin: 10px 0 18px;
+
+    color: #514332;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.historia__momento p {
+    margin: 0 0 16px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.94rem;
+    line-height: 2.05;
+    text-align: justify;
+}
+
+/* Cierre */
+
+.historia__final {
+    position: relative;
+    margin-top: 75px;
+    padding: 48px 30px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(230, 185, 74, 0.14),
+            transparent 75%
+        );
+
+    border: 1px solid rgba(200, 154, 54, 0.25);
+
+    text-align: center;
+}
+
+.historia__final::before,
+.historia__final::after {
+    content: "✧";
+    position: absolute;
+
+    color: #c89a36;
+    font-size: 1.2rem;
+}
+
+.historia__final::before {
+    top: 12px;
+    left: 15px;
+}
+
+.historia__final::after {
+    right: 15px;
+    bottom: 12px;
+}
+
+.historia__final > span {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.historia__final > span img {
+    display: block;
+    width: 54px;
+    height: 45px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.historia__final p {
+    max-width: 600px;
+    margin: auto;
+
+    color: #98712c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.5rem, 4vw, 1.9rem);
+    font-style: italic;
+    line-height: 1.55;
+}
+
+.historia__final small {
+    display: block;
+    margin-top: 18px;
+
+    color: #81715e;
+    font-family: "Caveat", cursive;
+    font-size: 1.55rem;
+}
+
+
+/* =========================================
+   CAPÍTULO 2 — TU ESENCIA
+   Composición botánica
+========================================= */
+
+.esencia {
+    position: relative;
+    max-width: 760px;
+    margin: 35px auto 0;
+}
+
+/* Encabezado */
+
+.esencia__encabezado {
+    position: relative;
+    padding: 45px 30px;
+    margin-bottom: 55px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.65),
+            rgba(230, 185, 74, 0.07)
+        );
+
+    border: 1px solid rgba(200, 154, 54, 0.25);
+    border-radius: 3px;
+
+    text-align: center;
+}
+
+.esencia__encabezado::before {
+    content: "❀";
+    display: block;
+    margin-bottom: 18px;
+
+    color: #c89a36;
+    font-size: 2rem;
+}
+
+.esencia__etiqueta {
+    color: #a98545;
+    font-family: "Lora", serif;
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+}
+
+.esencia__encabezado h3 {
+    margin: 20px 0;
+
+    color: #98712c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.esencia__encabezado p {
+    max-width: 560px;
+    margin: auto;
+
+    color: #75634f;
+    font-family: "Lora", serif;
+    font-size: 0.94rem;
+    line-height: 2;
+}
+
+/* Detalles personales */
+
+.esencia__detalle {
+    position: relative;
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 24px;
+
+    margin: 55px 0;
+    padding: 25px 20px;
+
+    background: rgba(255, 255, 255, 0.24);
+    border-bottom: 1px solid rgba(200, 154, 54, 0.2);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.esencia__detalle:hover {
+    background: rgba(255, 255, 255, 0.48);
+    transform: translateX(4px);
+}
+
+/* Símbolos */
+
+.esencia__simbolo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    border: 1px solid rgba(200, 154, 54, 0.5);
+    border-radius: 50%;
+
+    background: rgba(230, 185, 74, 0.09);
+
+    color: #b28b43;
+    font-size: 1.6rem;
+}
+
+/* Textos */
+
+.esencia__subtitulo {
+    display: inline-block;
+    margin-bottom: 9px;
+
+    color: #aa8545;
+    font-family: "Lora", serif;
+    font-size: 0.65rem;
+    letter-spacing: 2.5px;
+}
+
+.esencia__detalle h3 {
+    margin: 0 0 17px;
+
+    color: #514332;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.esencia__detalle p {
+    margin: 0 0 16px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.93rem;
+    line-height: 2;
+    text-align: justify;
+}
+
+/* Cierre */
+
+.esencia__final {
+    position: relative;
+    margin-top: 70px;
+    padding: 45px 30px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(230, 185, 74, 0.16),
+            transparent 75%
+        );
+
+    border-top: 1px solid rgba(200, 154, 54, 0.3);
+    border-bottom: 1px solid rgba(200, 154, 54, 0.3);
+
+    text-align: center;
+}
+
+.esencia__final > span {
+    display: block;
+    margin-bottom: 18px;
+
+    color: #c89a36;
+    font-size: 2.3rem;
+}
+
+.esencia__final p {
+    max-width: 590px;
+    margin: auto;
+
+    color: #98712c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.5rem, 4vw, 1.9rem);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.esencia__final small {
+    display: block;
+    margin-top: 22px;
+
+    color: #81715e;
+    font-family: "Caveat", cursive;
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   CAPÍTULO 3 — NUESTRAS PALABRAS
+   Cartas, audios y botiquín
+   Diseño editorial V2
+========================================= */
+
+.palabras {
+    position: relative;
+    max-width: 790px;
+    margin: 35px auto 0;
+    color: #463a2d;
+}
+
+/* -----------------------------------------
+   ENCABEZADO
+----------------------------------------- */
+
+.palabras__encabezado {
+    position: relative;
+    padding: 55px 35px 48px;
+    margin-bottom: 65px;
+    overflow: hidden;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(230, 185, 74, 0.2),
+            transparent 55%
+        ),
+        linear-gradient(145deg, #fffdf7, #f5ead5);
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+
+    box-shadow:
+        0 15px 35px rgba(70, 58, 45, 0.07),
+        inset 0 0 35px rgba(255, 255, 255, 0.45);
+}
+
+.palabras__encabezado::before,
+.palabras__encabezado::after {
+    position: absolute;
+    color: rgba(200, 154, 54, 0.5);
+    pointer-events: none;
+}
+
+.palabras__encabezado::before {
+    content: "❀";
+    top: 15px;
+    left: 20px;
+    font-size: 2rem;
+}
+
+.palabras__encabezado::after {
+    content: "✧";
+    right: 22px;
+    bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.palabras__etiqueta {
+    display: block;
+
+    color: #a98545;
+    font-family: "Lora", serif;
+    font-size: 0.64rem;
+    letter-spacing: 3px;
+}
+
+.palabras__ornamento {
+    margin: 20px 0 8px;
+
+    color: #c89a36;
+    font-size: 2rem;
+}
+
+.palabras__encabezado h3 {
+    margin: 10px 0 18px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.palabras__encabezado p {
+    max-width: 570px;
+    margin: 12px auto;
+
+    color: #756752;
+    font-family: "Lora", serif;
+    font-size: 0.91rem;
+    line-height: 2;
+}
+
+.palabras__firma {
+    display: block;
+    margin-top: 22px;
+
+    color: #98712c;
+    font-family: "Caveat", cursive;
+    font-size: 1.65rem;
+}
+
+/* -----------------------------------------
+   NÚMEROS Y SUBTÍTULOS
+----------------------------------------- */
+
+.palabras__numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 37px;
+    height: 37px;
+    margin-bottom: 15px;
+
+    border: 1px solid rgba(200, 154, 54, 0.55);
+    border-radius: 50%;
+
+    color: #a98545;
+    background: rgba(230, 185, 74, 0.08);
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.15rem;
+}
+
+.palabras__subtitulo {
+    display: block;
+    margin-bottom: 9px;
+
+    color: #ad8745;
+    font-family: "Lora", serif;
+    font-size: 0.63rem;
+    letter-spacing: 2.2px;
+}
+
+/* -----------------------------------------
+   CARTA
+----------------------------------------- */
+
+.palabras__carta {
+    position: relative;
+    margin: 0 0 75px;
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.72),
+            rgba(248, 239, 220, 0.8)
+        );
+
+    border: 1px solid rgba(200, 154, 54, 0.3);
+
+    box-shadow: 0 12px 32px rgba(70, 58, 45, 0.06);
+}
+
+.palabras__carta-intro {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.palabras__carta-intro .palabras__numero {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.palabras__carta-intro h3,
+.palabras__audios-encabezado h3 {
+    margin: 0;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+/* Sobre */
+
+.palabras__sobre {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 235px;
+    padding: 25px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 255, 255, 0.6),
+            transparent 65%
+        ),
+        #ead9b9;
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+}
+
+.palabras__sobre::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px dashed rgba(152, 113, 44, 0.38);
+    pointer-events: none;
+}
+
+
+.palabras__sobre-cuerpo {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: min(100%, 340px);
+    min-height: 175px;
+    padding: 25px;
+
+    background: linear-gradient(145deg, #fffaf0, #f4e8d1);
+
+    border: 1px solid rgba(200, 154, 54, 0.45);
+
+    box-shadow: 0 12px 25px rgba(70, 58, 45, 0.12);
+
+    transform: rotate(-2deg);
+    transition: transform 0.4s ease;
+}
+
+/* Ilustración del sobre */
+
+.palabras__sobre-ilustracion {
+    position: absolute;
+    z-index: -1;
+
+    width: 180px;
+    height: 120px;
+
+    object-fit: contain;
+    opacity: 0.24;
+
+    pointer-events: none;
+    user-select: none;
+}
+
+.palabras__sobre:hover .palabras__sobre-cuerpo {
+    transform: rotate(0deg) translateY(-4px);
+}
+
+.palabras__sello {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    background: #c89a36;
+    color: #fffaf0;
+    font-size: 1.6rem;
+
+    box-shadow: 0 4px 12px rgba(152, 113, 44, 0.2);
+}
+
+
+.palabras__sobre-texto {
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.9rem;
+}
+
+.palabras__sobre-detalle {
+    margin-top: 5px;
+
+    color: #9a876d;
+    font-family: "Caveat", cursive;
+    font-size: 1.25rem;
+}
+
+/* Botón abrir carta */
+
+.palabras__abrir-carta {
+    display: block;
+    margin: 28px auto 0;
+    padding: 13px 28px;
+
+    background: #c89a36;
+    color: #fffdf7;
+
+    border: 1px solid #b28b43;
+    border-radius: 30px;
+
+    font-family: "Lora", serif;
+    font-size: 0.84rem;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.palabras__abrir-carta:hover {
+    background: #a77c2e;
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(167, 124, 46, 0.2);
+}
+
+/* Interior de la carta */
+
+.palabras__carta-interior {
+    position: relative;
+    margin-top: 35px;
+    padding: 45px 38px;
+
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 37px,
+            rgba(200, 154, 54, 0.13) 38px
+        ),
+        #fffdf6;
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+
+    box-shadow: 0 12px 28px rgba(70, 58, 45, 0.08);
+
+    animation: aparecerCarta 0.6s ease both;
+}
+
+/* Impide mostrar la carta cuando está cerrada */
+
+.palabras__carta-interior[hidden] {
+    display: none !important;
+}
+
+.palabras__carta-destino {
+    display: block;
+    margin-bottom: 22px;
+
+    color: #b28b43;
+    font-family: "Lora", serif;
+    font-size: 0.63rem;
+    letter-spacing: 3px;
+}
+
+.palabras__carta-interior h3 {
+    margin: 0 0 25px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.1rem;
+    font-weight: 500;
+}
+
+.palabras__carta-interior p {
+    margin: 0 0 20px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 2.1;
+    text-align: left;
+}
+
+.palabras__carta-interior footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    margin-top: 35px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(200, 154, 54, 0.25);
+
+    color: #80602f;
+    font-family: "Lora", serif;
+    font-size: 0.84rem;
+}
+
+.palabras__carta-interior footer strong {
+    margin-top: 8px;
+
+    font-family: "Caveat", cursive;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+.palabras__firma-final {
+    margin-top: 12px;
+
+    color: #c89a36;
+    font-size: 1.6rem;
+}
+
+/* -----------------------------------------
+   MENSAJES DE VOZ
+----------------------------------------- */
+
+.palabras__audios {
+    position: relative;
+    margin: 75px 0;
+    padding: 38px;
+
+    background: linear-gradient(145deg, #eef0e5, #e2e7d6);
+
+    border: 1px solid rgba(119, 131, 93, 0.3);
+}
+
+.palabras__audios-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.palabras__audios-encabezado .palabras__numero {
+    flex-shrink: 0;
+    margin: 0;
+
+    border-color: rgba(119, 131, 93, 0.5);
+    color: #68744e;
+    background: rgba(119, 131, 93, 0.09);
+}
+
+.palabras__audios-encabezado .palabras__subtitulo {
+    color: #77835d;
+}
+
+.palabras__audios-encabezado h3 {
+    color: #536044;
+}
+
+/* Cassette */
+
+.palabras__cassette {
+    position: relative;
+    width: min(100%, 390px);
+    margin: 0 auto;
+    padding: 25px;
+
+    background: linear-gradient(145deg, #f8f2df, #e6d8b8);
+
+    border: 2px solid #bca77e;
+    border-radius: 12px;
+
+    box-shadow:
+        0 15px 25px rgba(70, 58, 45, 0.13),
+        inset 0 0 15px rgba(255, 255, 255, 0.6);
+
+    transform: rotate(-1deg);
+    transition: transform 0.35s ease;
+}
+
+.palabras__cassette:hover {
+    transform: rotate(0deg) translateY(-4px);
+}
+
+.palabras__cassette-etiqueta {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 9px 13px;
+
+    background: #fffaf0;
+    border: 1px solid rgba(152, 113, 44, 0.25);
+
+    color: #80602f;
+    font-family: "Lora", serif;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+}
+
+.palabras__cassette-centro {
+    margin-top: 15px;
+    padding: 22px;
+
+    background: #d6c6a3;
+    border: 1px solid rgba(152, 113, 44, 0.3);
+    border-radius: 5px;
+}
+
+.palabras__cassette-cinta {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    width: 155px;
+    height: 65px;
+    margin: auto;
+
+    background: #f2e8d3;
+    border: 1px solid #bca77e;
+    border-radius: 9px;
+}
+
+.palabras__cassette-cinta span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    border: 5px solid #a58c5d;
+    border-radius: 50%;
+
+    color: #80602f;
+    font-size: 0.9rem;
+}
+
+.palabras__cassette-linea {
+    width: 75%;
+    height: 5px;
+    margin: 16px auto 0;
+
+    background: #a58c5d;
+    border-radius: 5px;
+}
+
+.palabras__cassette-pie {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: 16px;
+
+    color: #80602f;
+    font-family: "Lora", serif;
+    font-size: 0.55rem;
+    letter-spacing: 1px;
+}
+
+.palabras__audios-descripcion {
+    max-width: 500px;
+    margin: 30px auto 20px;
+
+    color: #5e684d;
+    font-family: "Lora", serif;
+    font-size: 0.88rem;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.palabras__audios-nota {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    max-width: 430px;
+    margin: 25px auto 0;
+    padding: 15px;
+
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(119, 131, 93, 0.2);
+}
+
+.palabras__audios-nota span {
+    color: #77835d;
+    font-size: 1.5rem;
+}
+
+.palabras__audios-nota p {
+    margin: 0;
+
+    color: #68744e;
+    font-family: "Caveat", cursive;
+    font-size: 1.3rem;
+}
+
+/* -----------------------------------------
+   BOTIQUÍN EMOCIONAL
+----------------------------------------- */
+
+.palabras__botiquin {
+    position: relative;
+    padding: 48px 35px;
+    margin: 75px 0;
+
+    overflow: hidden;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(230, 185, 74, 0.2),
+            transparent 65%
+        ),
+        linear-gradient(145deg, #fffaf0, #f1e4c9);
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+
+    box-shadow:
+        0 14px 35px rgba(70, 58, 45, 0.08),
+        inset 0 0 25px rgba(255, 255, 255, 0.5);
+}
+
+.palabras__botiquin-decoracion {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    margin-bottom: 20px;
+
+    color: #c89a36;
+    font-size: 1.5rem;
+}
+
+.palabras__botiquin-decoracion span:nth-child(2) {
+    transform: translateY(-9px);
+}
+
+.palabras__botiquin > .palabras__numero {
+    display: flex;
+    margin: 0 auto 18px;
+}
+
+.palabras__botiquin h3 {
+    margin: 12px 0 15px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 5vw, 3rem);
+    font-weight: 500;
+}
+
+.palabras__botiquin > p {
+    max-width: 510px;
+    margin: auto;
+
+    color: #756752;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 2;
+}
+
+.palabras__boton-botiquin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 28px;
+    padding: 15px 28px;
+
+    background: #77835d;
+    color: #fffdf5;
+
+    border: 1px solid #68744e;
+    border-radius: 30px;
+
+    font-family: "Lora", serif;
+    font-size: 0.82rem;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.palabras__boton-botiquin span {
+    font-size: 1.1rem;
+}
+
+.palabras__boton-botiquin:hover {
+    background: #65734d;
+    transform: translateY(-3px);
+
+    box-shadow: 0 9px 20px rgba(101, 115, 77, 0.2);
+}
+
+/* -----------------------------------------
+   ANIMACIONES
+----------------------------------------- */
+
+@keyframes aparecerCarta {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE — TABLETAS Y MÓVILES
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* Estructura general */
+
+    .capitulo-panel {
+        width: calc(100% - 22px);
+        margin: 22px auto;
+        padding: 40px 22px;
+    }
+
+    .capitulo-panel__descripcion {
+        margin-bottom: 35px;
+        font-size: 0.88rem;
+    }
+
+    /* Capítulo 1 */
+
+    .historia__encabezado {
+        padding: 35px 12px;
+        margin-bottom: 45px;
+    }
+
+    .historia__etiqueta {
+        font-size: 0.57rem;
+        letter-spacing: 2px;
+    }
+
+    .historia__encabezado h3 {
+        font-size: 1.9rem;
+    }
+
+    .historia__momento {
+        grid-template-columns: 42px 1fr;
+        gap: 13px;
+        margin: 42px 0;
+    }
+
+    .historia__momento:not(:last-of-type)::after {
+        left: 19px;
+    }
+
+    .historia__numero {
+        width: 39px;
+        height: 39px;
+        font-size: 1.15rem;
+    }
+
+    .historia__momento h3 {
+        font-size: 1.65rem;
+    }
+
+    .historia__momento p {
+        font-size: 0.88rem;
+        line-height: 1.85;
+        text-align: left;
+    }
+
+    .historia__subtitulo {
+        font-size: 0.6rem;
+        letter-spacing: 1.5px;
+    }
+
+    .historia__final {
+        margin-top: 50px;
+        padding: 40px 18px;
+    }
+
+    .historia__final p {
+        font-size: 1.4rem;
+    }
+
+    /* Capítulo 2 */
+
+    .esencia__encabezado {
+        padding: 35px 18px;
+        margin-bottom: 40px;
+    }
+
+    .esencia__etiqueta {
+        font-size: 0.57rem;
+        letter-spacing: 2px;
+    }
+
+    .esencia__detalle {
+        grid-template-columns: 43px 1fr;
+        gap: 13px;
+
+        margin: 35px 0;
+        padding: 20px 5px;
+    }
+
+    .esencia__simbolo {
+        width: 39px;
+        height: 39px;
+        font-size: 1.2rem;
+    }
+
+    .esencia__detalle h3 {
+        font-size: 1.6rem;
+    }
+
+    .esencia__detalle p {
+        font-size: 0.87rem;
+        line-height: 1.85;
+        text-align: left;
+    }
+
+    .esencia__subtitulo {
+        font-size: 0.58rem;
+        letter-spacing: 1.5px;
+    }
+
+    .esencia__final {
+        margin-top: 50px;
+        padding: 35px 15px;
+    }
+
+    .esencia__final small {
+        font-size: 1.35rem;
+    }
+
+    /* Capítulo 3 */
+
+    .palabras__encabezado {
+        padding: 42px 20px;
+        margin-bottom: 42px;
+    }
+
+    .palabras__etiqueta {
+        font-size: 0.56rem;
+        letter-spacing: 2px;
+    }
+
+    .palabras__carta {
+        padding: 22px 16px;
+        margin-bottom: 50px;
+    }
+
+    .palabras__carta-intro,
+    .palabras__audios-encabezado {
+        gap: 12px;
+    }
+
+    .palabras__carta-intro h3,
+    .palabras__audios-encabezado h3 {
+        font-size: 1.65rem;
+    }
+
+    .palabras__sobre {
+        min-height: 205px;
+        padding: 15px;
+    }
+
+    .palabras__sobre-cuerpo {
+        min-height: 155px;
+    }
+
+    .palabras__carta-interior {
+        padding: 32px 20px;
+    }
+
+    .palabras__carta-interior h3 {
+        font-size: 1.75rem;
+    }
+
+    .palabras__carta-interior p {
+        font-size: 0.84rem;
+        line-height: 1.95;
+    }
+
+    .palabras__audios {
+        padding: 27px 17px;
+        margin: 55px 0;
+    }
+
+    .palabras__cassette {
+        padding: 17px;
+    }
+
+    .palabras__cassette-pie {
+        font-size: 0.48rem;
+    }
+
+    .palabras__botiquin {
+        padding: 38px 20px;
+        margin: 55px 0;
+    }
+
+    .palabras__botiquin > p {
+        font-size: 0.84rem;
+    }
+
+    .palabras__boton-botiquin {
+        padding: 13px 20px;
+        font-size: 0.75rem;
+    }
+}
+
+
+/* =========================================
+   ACCESIBILIDAD — MOVIMIENTO REDUCIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .capitulo-panel,
+    .historia__numero,
+    .esencia__detalle,
+    .palabras__sobre-cuerpo,
+    .palabras__abrir-carta,
+    .palabras__cassette,
+    .palabras__boton-botiquin,
+    .palabras__carta-interior {
+        animation: none;
+        transition: none;
+    }
+
+    .capitulo-panel__cerrar {
+        transition: none;
+    }
+}
+
+
+/* =========================================
+   CAPÍTULO 5 — LO QUE VIENE
+   Diario de nuevos comienzos
+========================================= */
+
+.futuro {
+    position: relative;
+    max-width: 790px;
+    margin: 35px auto 0;
+    color: #463a2d;
+}
+
+/* Encabezado */
+
+.futuro__encabezado {
+    position: relative;
+    padding: 55px 38px 48px;
+    margin-bottom: 65px;
+    overflow: hidden;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(230, 185, 74, 0.22),
+            transparent 65%
+        ),
+        linear-gradient(145deg, #fffdf7, #f5ead5);
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+
+    box-shadow:
+        0 14px 35px rgba(70, 58, 45, 0.07),
+        inset 0 0 30px rgba(255, 255, 255, 0.4);
+}
+
+.futuro__encabezado::before,
+.futuro__encabezado::after {
+    position: absolute;
+    color: rgba(200, 154, 54, 0.55);
+    pointer-events: none;
+}
+
+.futuro__encabezado::before {
+    content: "✧";
+    top: 18px;
+    left: 22px;
+    font-size: 1.8rem;
+}
+
+.futuro__encabezado::after {
+    content: "❀";
+    right: 22px;
+    bottom: 15px;
+    font-size: 1.7rem;
+}
+
+.futuro__etiqueta {
+    display: block;
+
+    color: #a98545;
+    font-family: "Lora", serif;
+    font-size: 0.64rem;
+    letter-spacing: 3px;
+}
+
+.futuro__ornamento {
+    margin: 22px 0 10px;
+
+    color: #c89a36;
+    font-size: 2.1rem;
+
+    animation: futuroBrillo 4s ease-in-out infinite;
+}
+
+.futuro__encabezado h3 {
+    margin: 10px 0 18px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.futuro__encabezado p {
+    max-width: 570px;
+    margin: auto;
+
+    color: #756752;
+    font-family: "Lora", serif;
+    font-size: 0.91rem;
+    line-height: 2;
+}
+
+/* Momentos del futuro */
+
+.futuro__momento {
+    position: relative;
+    display: grid;
+    grid-template-columns: 55px 1fr;
+    gap: 22px;
+
+    margin: 50px 0;
+    padding: 28px 24px;
+
+    background: rgba(255, 255, 255, 0.32);
+    border-bottom: 1px solid rgba(200, 154, 54, 0.25);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.futuro__momento:hover {
+    background: rgba(255, 255, 255, 0.58);
+    transform: translateX(4px);
+}
+
+.futuro__numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    border: 1px solid rgba(200, 154, 54, 0.6);
+    border-radius: 50%;
+
+    background: #faf3e5;
+    color: #a47c32;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.35rem;
+
+    box-shadow: 0 0 0 6px rgba(230, 185, 74, 0.08);
+}
+
+.futuro__subtitulo {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #ad8745;
+    font-family: "Lora", serif;
+    font-size: 0.64rem;
+    letter-spacing: 2px;
+    line-height: 1.7;
+}
+
+.futuro__momento h3 {
+    margin: 0 0 17px;
+
+    color: #514332;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.futuro__momento p {
+    margin: 0;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.92rem;
+    line-height: 2;
+    text-align: left;
+}
+
+/* Lista de deseos */
+
+.futuro__deseos {
+    position: relative;
+    margin: 70px 0;
+    padding: 42px 38px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(230, 185, 74, 0.14),
+            transparent 55%
+        ),
+        linear-gradient(145deg, #f7f0e2, #fffdf7);
+
+    border: 1px solid rgba(200, 154, 54, 0.3);
+}
+
+.futuro__deseos::before {
+    content: "✿";
+    display: block;
+    margin-bottom: 18px;
+
+    color: #c89a36;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.futuro__deseos > .futuro__subtitulo {
+    text-align: center;
+}
+
+.futuro__deseos h3 {
+    margin: 12px 0 30px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.3rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.futuro__deseos ul {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    max-width: 590px;
+    margin: auto;
+    padding: 0;
+
+    list-style: none;
+}
+
+.futuro__deseos li {
+    position: relative;
+    padding-left: 32px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.futuro__deseos li::before {
+    content: "✧";
+    position: absolute;
+    left: 4px;
+    top: 0;
+
+    color: #c89a36;
+    font-size: 1.1rem;
+}
+
+/* Carta para el futuro */
+
+.futuro__carta {
+    position: relative;
+    margin: 70px 0 25px;
+    padding: 42px 38px;
+
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 36px,
+            rgba(200, 154, 54, 0.1) 37px
+        ),
+        #fffdf6;
+
+    border: 1px solid rgba(200, 154, 54, 0.35);
+
+    box-shadow: 0 14px 35px rgba(70, 58, 45, 0.07);
+}
+
+.futuro__carta::before {
+    content: "✉";
+    display: block;
+    margin-bottom: 18px;
+
+    color: #c89a36;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.futuro__carta > .futuro__numero {
+    margin: 0 auto 20px;
+}
+
+.futuro__carta > .futuro__subtitulo {
+    text-align: center;
+}
+
+.futuro__carta h3 {
+    margin: 12px 0 30px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.8rem, 4vw, 2.35rem);
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.25;
+}
+
+.futuro__carta p {
+    margin: 0 0 20px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 2.05;
+}
+
+.futuro__firma {
+    display: block;
+    margin-top: 32px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(200, 154, 54, 0.25);
+
+    color: #98712c;
+    font-family: "Caveat", cursive;
+    font-size: 1.55rem;
+    text-align: right;
+}
+
+/* =========================================
+   CAPÍTULO 6 — SIEMPRE AQUÍ
+   Carta y recuerdos especiales
+========================================= */
+
+.siempre {
+    position: relative;
+    max-width: 790px;
+    margin: 35px auto 0;
+    color: #463a2d;
+}
+
+/* Encabezado */
+
+.siempre__encabezado {
+    position: relative;
+    padding: 55px 38px 48px;
+    margin-bottom: 65px;
+    overflow: hidden;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(230, 185, 74, 0.23),
+            transparent 62%
+        ),
+        linear-gradient(145deg, #fffdf7, #f5ead5);
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+
+    box-shadow:
+        0 15px 38px rgba(70, 58, 45, 0.08),
+        inset 0 0 35px rgba(255, 255, 255, 0.5);
+}
+
+.siempre__encabezado::before {
+    content: "❀";
+    position: absolute;
+    top: 15px;
+    left: 20px;
+
+    color: rgba(200, 154, 54, 0.5);
+    font-size: 1.8rem;
+}
+
+.siempre__encabezado::after {
+    content: "✧";
+    position: absolute;
+    right: 22px;
+    bottom: 15px;
+
+    color: rgba(200, 154, 54, 0.5);
+    font-size: 1.7rem;
+}
+
+.siempre__etiqueta {
+    display: block;
+
+    color: #a98545;
+    font-family: "Lora", serif;
+    font-size: 0.63rem;
+    letter-spacing: 2.5px;
+}
+
+.siempre__ornamento {
+    margin: 22px 0 8px;
+
+    color: #c89a36;
+    font-size: 2.2rem;
+}
+
+.siempre__encabezado h3 {
+    margin: 10px 0 18px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    font-weight: 500;
+}
+
+.siempre__encabezado p {
+    max-width: 570px;
+    margin: auto;
+
+    color: #756752;
+    font-family: "Lora", serif;
+    font-size: 0.91rem;
+    line-height: 2;
+}
+
+/* Elementos comunes */
+
+.siempre__momento,
+.siempre__detalles,
+.siempre__acompanamiento {
+    position: relative;
+    margin: 55px 0;
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.32);
+    border: 1px solid rgba(200, 154, 54, 0.22);
+
+    box-shadow: 0 8px 25px rgba(70, 58, 45, 0.035);
+}
+
+.siempre__numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+    margin-bottom: 20px;
+
+    border: 1px solid rgba(200, 154, 54, 0.55);
+    border-radius: 50%;
+
+    background: #faf3e5;
+    color: #a47c32;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3rem;
+
+    box-shadow: 0 0 0 6px rgba(230, 185, 74, 0.07);
+}
+
+.siempre__subtitulo {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #ad8745;
+    font-family: "Lora", serif;
+    font-size: 0.63rem;
+    letter-spacing: 2px;
+    line-height: 1.7;
+}
+
+.siempre__momento h3,
+.siempre__detalles > h3,
+.siempre__acompanamiento h3 {
+    margin: 0 0 22px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.15rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.siempre__momento p,
+.siempre__acompanamiento p {
+    margin: 0 0 18px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 2.05;
+}
+
+/* Detalles que admiro */
+
+.siempre__detalles {
+    background:
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(230, 185, 74, 0.12),
+            transparent 60%
+        ),
+        rgba(255, 253, 247, 0.65);
+}
+
+.siempre__detalle {
+    display: grid;
+    grid-template-columns: 55px 1fr;
+    gap: 18px;
+    align-items: start;
+
+    padding: 22px 10px;
+
+    border-bottom: 1px solid rgba(200, 154, 54, 0.2);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.siempre__detalle:last-child {
+    border-bottom: none;
+}
+
+.siempre__detalle:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateX(4px);
+}
+
+.siempre__detalle > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    border: 1px solid rgba(200, 154, 54, 0.3);
+    border-radius: 50%;
+
+    background: rgba(230, 185, 74, 0.1);
+
+    font-size: 1.45rem;
+}
+
+.siempre__detalle h4 {
+    margin: 0 0 9px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+}
+
+.siempre__detalle p {
+    margin: 0;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.87rem;
+    line-height: 1.9;
+}
+
+/* Acompañamiento */
+
+.siempre__acompanamiento {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(238, 240, 229, 0.8),
+            rgba(226, 231, 214, 0.55)
+        );
+
+    border-color: rgba(119, 131, 93, 0.28);
+}
+
+.siempre__acompanamiento .siempre__numero {
+    border-color: rgba(119, 131, 93, 0.5);
+    color: #68744e;
+    background: #f1f2e9;
+}
+
+.siempre__acompanamiento .siempre__subtitulo {
+    color: #77835d;
+}
+
+.siempre__acompanamiento h3 {
+    color: #536044;
+}
+
+/* Carta final */
+
+.siempre__carta {
+    position: relative;
+    margin: 75px 0;
+    padding: 38px;
+
+    background: linear-gradient(145deg, #f8f0df, #fffdf7);
+
+    border: 1px solid rgba(200, 154, 54, 0.38);
+
+    box-shadow: 0 14px 35px rgba(70, 58, 45, 0.08);
+}
+
+.siempre__sobre {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 220px;
+    margin: 25px 0 35px;
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 255, 255, 0.7),
+            transparent 70%
+        ),
+        #ead9b9;
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+}
+
+.siempre__sobre::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px dashed rgba(152, 113, 44, 0.35);
+    pointer-events: none;
+}
+
+.siempre__sello {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+    margin-bottom: 14px;
+
+    border-radius: 50%;
+
+    background: #c89a36;
+    color: #fffaf0;
+    font-size: 1.7rem;
+
+    box-shadow: 0 5px 15px rgba(152, 113, 44, 0.2);
+}
+
+.siempre__sobre h3 {
+    margin: 0 0 8px;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.siempre__sobre p {
+    margin: 0;
+
+    color: #9a876d;
+    font-family: "Caveat", cursive;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+/* Contenido de la carta */
+
+.siempre__carta-contenido {
+    position: relative;
+    padding: 40px 35px;
+
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 36px,
+            rgba(200, 154, 54, 0.12) 37px
+        ),
+        #fffdf6;
+
+    border: 1px solid rgba(200, 154, 54, 0.3);
+}
+
+.siempre__carta-contenido > p {
+    margin: 0 0 20px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.89rem;
+    line-height: 2.05;
+}
+
+.siempre__carta-contenido .siempre__carta-destacada {
+    margin-top: 30px;
+    padding: 20px;
+
+    background: rgba(230, 185, 74, 0.12);
+    border-left: 3px solid #c89a36;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.siempre__carta-contenido footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    margin-top: 35px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(200, 154, 54, 0.25);
+
+    color: #80602f;
+    font-family: "Lora", serif;
+    font-size: 0.85rem;
+}
+
+.siempre__carta-contenido footer strong {
+    margin-top: 9px;
+
+    color: #98712c;
+    font-family: "Caveat", cursive;
+    font-size: 1.6rem;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* Último detalle */
+
+.siempre__secreto {
+    position: relative;
+    margin: 75px 0 20px;
+    padding: 45px 35px;
+
+    overflow: hidden;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(230, 185, 74, 0.2),
+            transparent 70%
+        ),
+        linear-gradient(145deg, #fffdf7, #f3e7ce);
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+}
+
+.siempre__secreto::before,
+.siempre__secreto::after {
+    content: "✧";
+    position: absolute;
+
+    color: rgba(200, 154, 54, 0.55);
+    font-size: 1.4rem;
+}
+
+.siempre__secreto::before {
+    top: 15px;
+    left: 18px;
+}
+
+.siempre__secreto::after {
+    right: 18px;
+    bottom: 15px;
+}
+
+.siempre__secreto h3 {
+    margin: 12px 0;
+
+    color: #80602f;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+}
+
+.siempre__secreto > p {
+    max-width: 450px;
+    margin: 0 auto 25px;
+
+    color: #756752;
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+/* Flor interactiva */
+
+.siempre__flor-secreta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin: 25px auto;
+    padding: 20px 30px;
+
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(200, 154, 54, 0.4);
+    border-radius: 50px;
+
+    color: #80602f;
+    font-family: "Lora", serif;
+    font-size: 0.85rem;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.siempre__flor-secreta > span:first-child {
+    font-size: 2.5rem;
+    transition: transform 0.4s ease;
+}
+
+.siempre__flor-secreta:hover {
+    background: #fffaf0;
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 24px rgba(152, 113, 44, 0.14);
+}
+
+.siempre__flor-secreta:hover > span:first-child {
+    transform: rotate(12deg) scale(1.12);
+}
+
+/* Mensaje revelado */
+
+.siempre__mensaje-secreto {
+    max-width: 570px;
+    margin: 30px auto 0;
+    padding: 32px;
+
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 36px,
+            rgba(200, 154, 54, 0.12) 37px
+        ),
+        #fffdf6;
+
+    border: 1px solid rgba(200, 154, 54, 0.4);
+
+    box-shadow: 0 12px 28px rgba(70, 58, 45, 0.07);
+
+    animation: aparecerCarta 0.6s ease both;
+}
+
+.siempre__mensaje-secreto[hidden] {
+    display: none !important;
+}
+
+.siempre__mensaje-secreto p {
+    margin: 0 0 18px;
+
+    color: #655747;
+    font-family: "Lora", serif;
+    font-size: 0.89rem;
+    line-height: 2;
+}
+
+.siempre__mensaje-secreto p:last-child {
+    margin-bottom: 0;
+
+    color: #98712c;
+    font-family: "Caveat", cursive;
+    font-size: 1.55rem;
+    text-align: center;
+}
+
+/* Animación decorativa */
+
+@keyframes futuroBrillo {
+    0%, 100% {
+        opacity: 0.7;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+}
+
+/* =========================================
+   RESPONSIVE — CAPÍTULOS 5 Y 6
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* Capítulo 5 */
+
+    .futuro__encabezado,
+    .siempre__encabezado {
+        padding: 40px 20px;
+        margin-bottom: 42px;
+    }
+
+    .futuro__etiqueta,
+    .siempre__etiqueta {
+        font-size: 0.55rem;
+        letter-spacing: 1.8px;
+        line-height: 1.8;
+    }
+
+    .futuro__encabezado h3,
+    .siempre__encabezado h3 {
+        font-size: 2rem;
+    }
+
+    .futuro__encabezado p,
+    .siempre__encabezado p {
+        font-size: 0.84rem;
+        line-height: 1.9;
+    }
+
+    .futuro__momento {
+        grid-template-columns: 39px 1fr;
+        gap: 13px;
+
+        margin: 35px 0;
+        padding: 20px 8px;
+    }
+
+    .futuro__numero,
+    .siempre__numero {
+        width: 36px;
+        height: 36px;
+        font-size: 1.1rem;
+    }
+
+    .futuro__momento h3,
+    .siempre__momento h3,
+    .siempre__detalles > h3,
+    .siempre__acompanamiento h3 {
+        font-size: 1.65rem;
+    }
+
+    .futuro__momento p,
+    .siempre__momento p,
+    .siempre__acompanamiento p {
+        font-size: 0.85rem;
+        line-height: 1.9;
+    }
+
+    .futuro__subtitulo,
+    .siempre__subtitulo {
+        font-size: 0.55rem;
+        letter-spacing: 1.4px;
+    }
+
+    .futuro__deseos {
+        margin: 50px 0;
+        padding: 32px 20px;
+    }
+
+    .futuro__deseos h3 {
+        font-size: 1.85rem;
+    }
+
+    .futuro__deseos li {
+        padding-left: 25px;
+        font-size: 0.84rem;
+        line-height: 1.8;
+    }
+
+    .futuro__carta {
+        margin: 50px 0;
+        padding: 30px 20px;
+    }
+
+    .futuro__carta h3 {
+        font-size: 1.8rem;
+    }
+
+    .futuro__carta p {
+        font-size: 0.84rem;
+        line-height: 1.9;
+    }
+
+    .futuro__firma {
+        font-size: 1.35rem;
+    }
+
+    /* Capítulo 6 */
+
+    .siempre__momento,
+    .siempre__detalles,
+    .siempre__acompanamiento {
+        margin: 40px 0;
+        padding: 25px 18px;
+    }
+
+    .siempre__detalle {
+        grid-template-columns: 42px 1fr;
+        gap: 12px;
+        padding: 18px 2px;
+    }
+
+    .siempre__detalle > span {
+        width: 38px;
+        height: 38px;
+        font-size: 1.15rem;
+    }
+
+    .siempre__detalle h4 {
+        font-size: 1.35rem;
+    }
+
+    .siempre__detalle p {
+        font-size: 0.82rem;
+        line-height: 1.8;
+    }
+
+    .siempre__carta {
+        margin: 50px 0;
+        padding: 25px 15px;
+    }
+
+    .siempre__sobre {
+        min-height: 190px;
+        padding: 22px 15px;
+    }
+
+    .siempre__sobre h3 {
+        font-size: 1.75rem;
+    }
+
+    .siempre__sobre p {
+        font-size: 1.15rem;
+    }
+
+    .siempre__carta-contenido {
+        padding: 30px 19px;
+    }
+
+    .siempre__carta-contenido > p {
+        font-size: 0.83rem;
+        line-height: 1.9;
+    }
+
+    .siempre__carta-contenido .siempre__carta-destacada {
+        padding: 15px;
+        font-size: 1.3rem;
+    }
+
+    .siempre__carta-contenido footer {
+        font-size: 0.78rem;
+    }
+
+    .siempre__carta-contenido footer strong {
+        font-size: 1.35rem;
+    }
+
+    .siempre__secreto {
+        margin: 50px 0 15px;
+        padding: 38px 18px;
+    }
+
+    .siempre__secreto h3 {
+        font-size: 1.85rem;
+    }
+
+    .siempre__secreto > p {
+        font-size: 0.84rem;
+    }
+
+    .siempre__flor-secreta {
+        width: 100%;
+        max-width: 290px;
+        padding: 17px 15px;
+        font-size: 0.76rem;
+    }
+
+    .siempre__mensaje-secreto {
+        padding: 25px 18px;
+    }
+
+    .siempre__mensaje-secreto p {
+        font-size: 0.83rem;
+        line-height: 1.9;
+    }
+
+    .siempre__mensaje-secreto p:last-child {
+        font-size: 1.4rem;
+    }
+}
+
+/* =========================================
+   ACCESIBILIDAD — MOVIMIENTO REDUCIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .futuro__ornamento,
+    .futuro__momento,
+    .siempre__detalle,
+    .siempre__flor-secreta,
+    .siempre__flor-secreta > span:first-child,
+    .siempre__mensaje-secreto {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* =========================================
+   RAPUNZEL — FLOR DORADA
+   CAPÍTULO: SIEMPRE AQUÍ
+========================================= */
+
+.siempre__flor-ilustracion {
+    display: block;
+    width: 46px;
+    height: 54px;
+    object-fit: contain;
+    margin: 0 auto 8px;
+
+    pointer-events: none;
+    user-select: none;
+}
+
+@media (max-width: 600px) {
+    .siempre__flor-ilustracion {
+        width: 40px;
+        height: 47px;
+    }
+}

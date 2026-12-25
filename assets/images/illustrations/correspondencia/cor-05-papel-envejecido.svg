@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="240" viewBox="-15 0 375 480" role="img" aria-labelledby="cor05-title cor05-desc">
+  <title id="cor05-title">Papel envejecido</title>
+  <desc id="cor05-desc">Hoja crema de borde irregular con lavados ocre suaves, sin texto ni marcas de escritura.</desc>
+  <defs>
+    <linearGradient id="cor05-paper" x1="0" y1="0" x2=".86" y2="1">
+      <stop stop-color="#fff9e9"/>
+      <stop offset=".48" stop-color="#f2e3c3"/>
+      <stop offset="1" stop-color="#e6d0a6"/>
+    </linearGradient>
+    <radialGradient id="cor05-wash">
+      <stop stop-color="#c49b5d" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#c49b5d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cor05-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b8955b" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#e0c993" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#a9844b" stop-opacity=".48"/>
+    </linearGradient>
+  </defs>
+
+  <path d="m47 31 19 4 18-5 22 3 21-5 19 6 24-4 19 5 21-4 19 7 22-4 18 6 19-2 17 13-3 20 6 18-4 22 5 21-6 20 4 20-7 20 5 22-6 20 3 20-6 18 4 23-8 19 3 22-8 17-20 1-18 7-20-5-21 6-21-5-21 6-20-5-20 6-19-7-21 5-18-7-22 4-18-8-20 5-16-10 3-20-7-18 5-21-6-20 6-20-5-20 7-21-5-20 8-18-4-20 7-19-5-21 10-17 19 3 19-7 19 5 20-6 20 6 19-6Z" fill="url(#cor05-paper)" stroke="url(#cor05-edge)" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="77" cy="91" rx="62" ry="49" fill="url(#cor05-wash)"/>
+  <ellipse cx="275" cy="347" rx="73" ry="64" fill="url(#cor05-wash)"/>
+  <path d="M55 51q-7 55-1 96m251 184q4 49-4 85M69 429q57 10 107 2" fill="none" stroke="#b89964" stroke-width="1.8" stroke-linecap="round" opacity=".36"/>
+  <path d="m272 50 18 5-5 19m-224 334 14 3-4 15" fill="none" stroke="#fffdf3" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>

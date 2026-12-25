@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="320" viewBox="0 0 240 640" role="img" aria-labelledby="title desc">
+  <title id="title">Luces para el sendero</title>
+  <desc id="desc">Puntos de luz y reflejos dispersos a los lados, pensados para complementar un camino existente.</desc>
+  <defs>
+    <radialGradient id="mag05-halo">
+      <stop stop-color="#fff4c2" stop-opacity=".74"/>
+      <stop offset=".36" stop-color="#efd17b" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#efd17b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mag05-reflection" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8dc" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#dbbd70" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#mag05-halo)">
+    <circle cx="46" cy="82" r="32"/>
+    <circle cx="193" cy="151" r="27"/>
+    <circle cx="66" cy="255" r="24"/>
+    <circle cx="181" cy="344" r="34"/>
+    <circle cx="48" cy="448" r="28"/>
+    <circle cx="190" cy="552" r="32"/>
+  </g>
+
+  <g fill="#e6c56f" fill-opacity=".88" stroke="#a88d50" stroke-width="1.2">
+    <circle cx="46" cy="82" r="3.8"/>
+    <circle cx="193" cy="151" r="3.2"/>
+    <circle cx="66" cy="255" r="3"/>
+    <circle cx="181" cy="344" r="4"/>
+    <circle cx="48" cy="448" r="3.2"/>
+    <circle cx="190" cy="552" r="3.6"/>
+  </g>
+
+  <g fill="url(#mag05-reflection)" stroke="#a6a27b" stroke-opacity=".54" stroke-width="1.2" stroke-linecap="round">
+    <path d="M30 112q12-8 23-3l-10 5q-8 2-13-2Z"/>
+    <path d="M178 187q11-7 22-2l-9 5q-9 2-13-3Z"/>
+    <path d="M53 293q9-6 18-2l-8 5q-6 1-10-3Z"/>
+    <path d="M164 388q13-8 25-2l-11 6q-9 2-14-4Z"/>
+    <path d="M35 486q10-7 21-2l-9 5q-7 2-12-3Z"/>
+    <path d="M177 594q10-7 20-2l-9 5q-7 2-11-3Z"/>
+  </g>
+
+  <g fill="#f8e7ad" opacity=".76">
+    <circle cx="91" cy="176" r="2"/>
+    <circle cx="142" cy="228" r="1.8"/>
+    <circle cx="115" cy="315" r="2.2"/>
+    <circle cx="91" cy="395" r="1.8"/>
+    <circle cx="139" cy="500" r="2"/>
+    <circle cx="112" cy="590" r="1.7"/>
+  </g>
+</svg>

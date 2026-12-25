@@ -1,0 +1,584 @@
+
+/* =========================================
+   AUDIOS PRINCIPALES — COLECCIÓN
+========================================= */
+
+.audios-lista {
+    display: grid;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.audio-tarjeta {
+    position: relative;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr) 25px;
+    align-items: start;
+    gap: 15px;
+
+    padding: 20px;
+
+    background: rgba(255, 252, 245, 0.88);
+    border: 1px solid rgba(200, 154, 54, 0.24);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(70, 58, 45, 0.06);
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.audio-tarjeta:hover {
+    transform: translateY(-2px);
+    border-color: rgba(200, 154, 54, 0.55);
+}
+
+.audio-tarjeta--activo {
+    border-color: #c89a36;
+    box-shadow: 0 7px 22px rgba(200, 154, 54, 0.14);
+}
+
+.audio-tarjeta__numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+    background: #f1e4c8;
+
+    color: #8d6b2c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.audio-tarjeta__contenido {
+    min-width: 0;
+}
+
+.audio-tarjeta__contenido h4 {
+    margin: 0 0 5px;
+
+    color: #463a2d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.45rem;
+    font-weight: 600;
+}
+
+.audio-tarjeta__contenido p {
+    margin: 0 0 13px;
+
+    color: #776957;
+    font-family: "Lora", serif;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.audio-tarjeta__reproductor {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 8px;
+}
+
+.audio-tarjeta__estado {
+    display: block;
+    min-height: 17px;
+    margin-top: 6px;
+
+    color: #9a7837;
+    font-family: "Lora", serif;
+    font-size: 0.72rem;
+}
+
+.audio-tarjeta__adorno {
+    color: #c89a36;
+    font-size: 1.3rem;
+}
+
+.audios-lista__nota {
+    margin: 22px 0 0;
+    padding: 15px;
+
+    border-left: 2px solid #c89a36;
+    background: rgba(230, 185, 74, 0.08);
+
+    color: #776957;
+    font-family: "Lora", serif;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* =========================================
+   RESPONSIVE — AUDIOS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .audio-tarjeta {
+        grid-template-columns: 34px minmax(0, 1fr) 18px;
+        gap: 10px;
+        padding: 15px 12px;
+    }
+
+    .audio-tarjeta__numero {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+    }
+
+    .audio-tarjeta__contenido h4 {
+        font-size: 1.25rem;
+    }
+
+    .audio-tarjeta__contenido p {
+        font-size: 0.8rem;
+    }
+
+    .audio-tarjeta__adorno {
+        font-size: 1rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .audio-tarjeta {
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   SORPRESAS — DETALLES POR DESCUBRIR
+========================================= */
+
+.sorpresas-lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.sorpresa-tarjeta {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 253, 247, 0.97),
+            rgba(247, 239, 220, 0.88)
+        );
+
+    border: 1px solid rgba(190, 151, 76, 0.30);
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 24px rgba(82, 65, 42, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.sorpresa-tarjeta:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(190, 151, 76, 0.65);
+
+    box-shadow:
+        0 12px 28px rgba(82, 65, 42, 0.10);
+}
+
+.sorpresa-tarjeta__encabezado {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.sorpresa-tarjeta__icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 44px;
+    height: 44px;
+
+    background: rgba(216, 185, 119, 0.18);
+    border: 1px solid rgba(190, 151, 76, 0.25);
+    border-radius: 50%;
+
+    font-size: 1.3rem;
+}
+
+.sorpresa-tarjeta__contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.sorpresa-tarjeta h3 {
+    margin: 0 0 8px;
+
+    color: #51412e;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.sorpresa-tarjeta p {
+    margin: 0;
+
+    color: #796b58;
+
+    font-family: "Lora", serif;
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+.sorpresa-tarjeta__boton {
+    align-self: flex-start;
+
+    padding: 11px 20px;
+
+    background: #a98648;
+    border: 1px solid #a98648;
+    border-radius: 30px;
+
+    color: #fffdf7;
+
+    font-family: "Lora", serif;
+    font-size: 0.82rem;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.sorpresa-tarjeta__boton:hover {
+    background: #876936;
+    transform: translateY(-2px);
+}
+
+.sorpresa-tarjeta__reproductor {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 5px;
+}
+
+.sorpresa-tarjeta__video {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    margin-top: 5px;
+
+    background: #211d18;
+    border-radius: 10px;
+}
+
+.sorpresa-tarjeta__estado {
+    min-height: 17px;
+
+    color: #9a7837;
+
+    font-family: "Lora", serif;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.sorpresa-tarjeta--video {
+    grid-column: 1 / -1;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(248, 239, 217, 0.98),
+            rgba(255, 252, 244, 0.98)
+        );
+
+    border-color: rgba(190, 151, 76, 0.48);
+}
+
+.sorpresa-tarjeta--video > .sorpresa-tarjeta__icono {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+}
+
+/* TABLETS */
+
+@media (max-width: 800px) {
+    .sorpresas-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .sorpresa-tarjeta--video {
+        grid-column: auto;
+    }
+}
+
+/* TELÉFONOS */
+
+@media (max-width: 600px) {
+    .sorpresas-lista {
+        gap: 14px;
+        margin-top: 22px;
+    }
+
+    .sorpresa-tarjeta {
+        padding: 19px 16px;
+        gap: 13px;
+    }
+
+    .sorpresa-tarjeta__icono {
+        width: 38px;
+        height: 38px;
+        font-size: 1.1rem;
+    }
+
+    .sorpresa-tarjeta h3 {
+        font-size: 1.35rem;
+    }
+
+    .sorpresa-tarjeta p {
+        font-size: 0.82rem;
+    }
+
+    .sorpresa-tarjeta__boton {
+        padding: 10px 17px;
+        font-size: 0.78rem;
+    }
+
+    .sorpresa-tarjeta__video {
+        max-height: 280px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .sorpresa-tarjeta,
+    .sorpresa-tarjeta__boton {
+        transition: none;
+    }
+
+    .sorpresa-tarjeta:hover,
+    .sorpresa-tarjeta__boton:hover {
+        transform: none;
+    }
+}
+
+
+/* =========================================
+   ACCESO — PEQUEÑOS SECRETOS DEL JARDÍN
+========================================= */
+
+.sorpresas-acceso {
+    position: relative;
+    width: min(100% - 40px, 1050px);
+    margin: 75px auto 50px;
+    padding: 55px 35px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(224, 190, 119, 0.17),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(255, 251, 241, 0.94),
+            rgba(244, 235, 215, 0.90)
+        );
+
+    border: 1px solid rgba(184, 145, 75, 0.30);
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 40px rgba(75, 58, 35, 0.07);
+}
+
+.sorpresas-acceso::before,
+.sorpresas-acceso::after {
+    position: absolute;
+    color: rgba(180, 139, 67, 0.45);
+    font-size: 1.5rem;
+    pointer-events: none;
+}
+
+.sorpresas-acceso::before {
+    content: "✿";
+    top: 20px;
+    left: 24px;
+}
+
+.sorpresas-acceso::after {
+    content: "✧";
+    right: 25px;
+    bottom: 20px;
+}
+
+.sorpresas-acceso__encabezado > span {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #b38b46;
+    font-size: 1.8rem;
+}
+
+.sorpresas-acceso__encabezado > p:first-of-type {
+    margin: 0 0 12px;
+
+    color: #a18451;
+
+    font-family: "Lora", serif;
+    font-size: 0.70rem;
+    letter-spacing: 0.22em;
+}
+
+.sorpresas-acceso__encabezado h2 {
+    margin: 0 0 14px;
+
+    color: #51412e;
+
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 600;
+}
+
+.sorpresas-acceso__encabezado > p:last-of-type {
+    max-width: 540px;
+    margin: 0 auto;
+
+    color: #796b58;
+
+    font-family: "Lora", serif;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.sorpresas-acceso__boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 28px;
+    padding: 13px 25px;
+
+    background: #a98648;
+    border: 1px solid #a98648;
+    border-radius: 35px;
+
+    color: #fffdf7;
+
+    font-family: "Lora", serif;
+    font-size: 0.85rem;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.sorpresas-acceso__boton:hover {
+    background: #876936;
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(137, 105, 54, 0.18);
+}
+
+.sorpresas-acceso__boton span {
+    font-size: 1.1rem;
+}
+
+.sorpresas-acceso__contenido {
+    margin-top: 35px;
+    padding-top: 30px;
+
+    border-top: 1px solid rgba(184, 145, 75, 0.25);
+}
+
+.sorpresas-acceso__contenido[hidden] {
+    display: none;
+}
+
+/* TELÉFONOS */
+
+@media (max-width: 600px) {
+
+    .sorpresas-acceso {
+        width: calc(100% - 28px);
+        margin: 45px auto 35px;
+        padding: 42px 17px;
+        border-radius: 14px;
+    }
+
+    .sorpresas-acceso::before {
+        top: 13px;
+        left: 13px;
+    }
+
+    .sorpresas-acceso::after {
+        right: 14px;
+        bottom: 12px;
+    }
+
+    .sorpresas-acceso__encabezado h2 {
+        font-size: 2rem;
+    }
+
+    .sorpresas-acceso__encabezado > p:last-of-type {
+        font-size: 0.82rem;
+    }
+
+    .sorpresas-acceso__boton {
+        max-width: 100%;
+        padding: 12px 17px;
+        font-size: 0.78rem;
+    }
+
+    .sorpresas-acceso__contenido {
+        margin-top: 25px;
+        padding-top: 22px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sorpresas-acceso__boton {
+        transition: none;
+    }
+
+    .sorpresas-acceso__boton:hover {
+        transform: none;
+    }
+
+}
